@@ -6,4 +6,3 @@ The Discord issue bot uploads the attachments of a forum post here when it creat
 
 - Files are stored on the `issue-assets` branch, in `discord/<forum post id>/`.
 - Don't rename or delete files there: the issues link to them by path.
-- Only people with access to this repository can see the images in the issues.
