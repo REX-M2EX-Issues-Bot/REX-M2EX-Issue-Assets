@@ -58,5 +58,14 @@
     "source": "message",
     "requested_by": "pannoniae",
     "previous": []
+  },
+  "1578557979920306307": {
+    "repo": "Pannoniae/m2tw",
+    "number": 532,
+    "url": "https://github.com/Pannoniae/m2tw/issues/532",
+    "kind": "bug",
+    "source": "message",
+    "requested_by": "pannoniae",
+    "previous": []
   }
 }
