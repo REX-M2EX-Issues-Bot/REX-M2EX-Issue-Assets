@@ -40,5 +40,14 @@
     "kind": "bug",
     "requested_by": "pannoniae",
     "previous": []
+  },
+  "1585072210895442037": {
+    "repo": "Pannoniae/m2tw",
+    "number": 530,
+    "url": "https://github.com/Pannoniae/m2tw/issues/530",
+    "kind": "bug",
+    "source": "message",
+    "requested_by": "arthurmorgan.42",
+    "previous": []
   }
 }
