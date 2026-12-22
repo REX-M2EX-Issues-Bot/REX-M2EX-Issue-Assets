@@ -17,10 +17,12 @@
   },
   "1584864094123728927": {
     "repo": "Pannoniae/m2tw",
-    "number": 517,
-    "url": "https://github.com/Pannoniae/m2tw/issues/517",
+    "number": 518,
+    "url": "https://github.com/Pannoniae/m2tw/issues/518",
     "kind": "bug",
     "requested_by": "arthurmorgan.42",
-    "previous": []
+    "previous": [
+      517
+    ]
   }
 }
