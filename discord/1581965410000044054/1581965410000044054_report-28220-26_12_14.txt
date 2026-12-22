@@ -1,0 +1,63 @@
+Mon Dec 14 04:24:57 2026
+Build: development x64 4fb3cf725 (Dec  7 2026 00:10:13)
+Symbols: XDB loaded (git: 4fb3cf7257646e002cb)
+Signature: VALID (official REX)
+Logging: enabled
+Processor: Architecture = 9, level = 25, rev = 2102, mask = FFFFFF
+OS: maj = 10, min = 0, build = 19045, ''
+
+Address: 0000000140486EE5  0001:00485EE5  M:\Program Files (x86)\Steam\steamapps\common\Rome Total War Gold\REX.exe
+Exception C0000005  EXCEPTION_ACCESS_VIOLATION
+GetLastError() = 00000003(3), errno = 9
+
+Registers
+RAX=0000000018080002  RBX=0000032A19438100  RCX=43D00000C2800000  RDX=43D00000C2800000
+RSI=0000032A19465000  RDI=43D00000C2800000  R8=0000000141F287D0   R9=0000000000000001
+R10=0000032A19465D50  R11=0000000000000007  R12=0000000000000009  R13=0000000140000000
+R14=0000032A19437800  R15=0000000000000009
+RIP=0000000140486EE5
+RSP=000000000014E630  RBP=000000000014E708
+DS=002B  ES=002B  FS=0053  GS=002B
+Flags=00010246
+
+Faulting address: FFFFFFFFFFFFFFFF (read)
+Bytes at RIP: C5 E2 59 41 14 C5 F8 10 CA C4 E2 61 AD 0D 99 A9
+
+
+Stack
+0x0000000140486EE5  0x000000000014E690  MINI_BANNER::update_position+95  src/game_rtw/banner.cpp(145)
+0x000000014107A2EF  0x000000000014E710  UNIT::update_banner_positions+19F  src/game_rtw/unit.cpp(1459)
+0x0000000140908A37  0x000000000014E7A0  UNIT_DISPLAY::add+127  src/game_rtw/display/unit_display.cpp(134)
+0x0000000140470B8A  0x000000000014E840  ARMY::unit_display_all_visible+5EA  src/game_rtw/army.cpp(3204)
+0x000000014055418F  0x000000000014EAA0  BATTLEFIELD_HANDLER::display_draw+78F  src/game_rtw/battlefield_handler.cpp(2438)
+0x0000000140A0B2B3  0x000000000014ED90  BATTLE_GAME_HANDLER::display_draw+23  src/game_rtw/game_battle_handler.cpp(314)
+0x0000000140BAE26F  0x000000000014F140  handler_run_loop+AEF  src/game_rtw/romans_event_handler.cpp(773)
+0x0000000141254F00  0x000000000014F750  WinMainInner+1F30  src/game_rtw/romans.cpp(1508)
+0x0000000141259411  0x000000000014FBA0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x0000000141252C64  0x000000000014FEE0  WinMain+DA4  src/game_rtw/romans.cpp(589)
+0x0000000141E9C679  0x000000000014FF20  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FF81A6C7124  0x000000000014FF50  BaseThreadInitThunk+14
+0x00007FF81C35CC91  0x000000000014FFD0  RtlUserThreadStart+21
+
+Stack
+0x0000000140486EE5  0x000000000014E690  MINI_BANNER::update_position+95  src/game_rtw/banner.cpp(145)
+0x000000014107A2EF  0x000000000014E710  UNIT::update_banner_positions+19F  src/game_rtw/unit.cpp(1459)
+0x0000000140908A37  0x000000000014E7A0  UNIT_DISPLAY::add+127  src/game_rtw/display/unit_display.cpp(134)
+0x0000000140470B8A  0x000000000014E840  ARMY::unit_display_all_visible+5EA  src/game_rtw/army.cpp(3204)
+0x000000014055418F  0x000000000014EAA0  BATTLEFIELD_HANDLER::display_draw+78F  src/game_rtw/battlefield_handler.cpp(2438)
+0x0000000140A0B2B3  0x000000000014ED90  BATTLE_GAME_HANDLER::display_draw+23  src/game_rtw/game_battle_handler.cpp(314)
+0x0000000140BAE26F  0x000000000014F140  handler_run_loop+AEF  src/game_rtw/romans_event_handler.cpp(773)
+0x0000000141254F00  0x000000000014F750  WinMainInner+1F30  src/game_rtw/romans.cpp(1508)
+0x0000000141259411  0x000000000014FBA0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x0000000141252C64  0x000000000014FEE0  WinMain+DA4  src/game_rtw/romans.cpp(589)
+0x0000000141E9C679  0x000000000014FF20  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FF81A6C7124  0x000000000014FF50  BaseThreadInitThunk+14
+0x00007FF81C35CC91  0x000000000014FFD0  RtlUserThreadStart+21
+
+Scripting
+  VMs: Lua=up Squirrel=up
+  Phase: DataBuild
+  Handler: <none executing>
+  Native modules: 0
+  Script log: last 0 of 0 (0 dropped)
+
