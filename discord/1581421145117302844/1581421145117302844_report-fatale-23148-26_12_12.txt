@@ -1,0 +1,87 @@
+Sat Dec 12 14:17:25 2026
+Build: development x64 e00a81ef5 (Dec  7 2026 00:03:23)
+Symbols: XDB loaded (git: 4fb3cf7257646e002cb)
+*** XDB/BUILD MISMATCH - wank stack; update the exe and its .xdb together ***
+Signature: VALID (official M2EX)
+Logging: enabled
+Processor: Architecture = 9, level = 6, rev = B701, mask = FFFF
+OS: maj = 10, min = 0, build = 26200, ''
+
+Address: 0000000140F77362  0001:00F76362  C:\Program Files (x86)\Steam\steamapps\common\Medieval II Total War\M2EX.exe
+Exception C0000005  EXCEPTION_ACCESS_VIOLATION
+GetLastError() = 00000003(3), errno = 9
+
+Registers
+RAX=0000000000000000  RBX=00000000FFFFFFFF  RCX=0000031547D0F000  RDX=0000031547D0F000
+RSI=0000031530500008  RDI=0000000000000001  R8=000000000015E4D0   R9=000000000015E590
+R10=39898A4997BCA16E  R11=000000000000000B  R12=0000031550ACB400  R13=0000031550B052A4
+R14=000000000015E4D0  R15=0000031550ACB400
+RIP=0000000140F77362
+RSP=000000000015E230  RBP=000000000015E288
+DS=002B  ES=002B  FS=0053  GS=002B
+Flags=00010206
+
+Faulting address: 0000000000000EC2 (read)
+Bytes at RIP: 80 B8 C2 0E 00 00 00 74 10 85 FF 0F 88 9A 00 00
+
+
+Stack
+0x0000000140F77362  0x000000000015E2A0  UNIT_DISPLAY::ShouldUnitBeRendered+42  src/game/display/unit_display.cpp(107)
+0x0000000141045F62  0x000000000015E4A0  UNIT_RENDERER::unit_render_aux<OFFICER_ACCESS_HELPER>+32  src/game/display/units/unit_render.cpp(1133)
+0x0000000140F72017  0x000000000015E570  UNIT_RENDERER::unit_render+5F7  src/game/display/units/unit_render.cpp(991)
+0x00000001420CB859  0x000000000015E690  Gfx::Viewport::Render+C29  src/core/graphics/viewport.cpp(205)
+0x0000000142066354  0x000000000015E6F0  Gfx::Graphics::Render+314  src/core/graphics/graphics.cpp(939)
+0x00000001419AAD04  0x000000000015E9E0  UI::UI_RADAR_MAP::generate+9D4  src/game/UI/ui_radar.cpp(1249)
+0x0000000140EB7654  0x000000000015EA10  DISPLAY::GAME_GFX::BattleRenderFirstTime+D4  src/game/display/game_gfx.cpp(1853)
+0x000000014110542F  0x000000000015EB00  BATTLE_GAME_HANDLER::display_draw+9F  src/game/game_battle_handler.cpp(1104)
+0x000000014131D274  0x000000000015F080  handler_run_loop+DB4  src/game/romans_event_handler.cpp(771)
+0x00000001400C6019  0x000000000015F6A0  WinMainInner+2509  src/game/romans.cpp(1603)
+0x00000001400C7E21  0x000000000015FAF0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x00000001400C354A  0x000000000015FF10  WinMain+AEA  src/game/romans.cpp(698)
+0x0000000142338B49  0x000000000015FF50  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FFE2440CDF7  0x000000000015FF80  BaseThreadInitThunk+17
+0x00007FFE260DEE4C  0x000000000015FFD0  RtlUserThreadStart+2C
+
+Stack
+0x0000000140F77362  0x000000000015E2A0  UNIT_DISPLAY::ShouldUnitBeRendered+42  src/game/display/unit_display.cpp(107)
+0x0000000141045F62  0x000000000015E4A0  UNIT_RENDERER::unit_render_aux<OFFICER_ACCESS_HELPER>+32  src/game/display/units/unit_render.cpp(1133)
+0x0000000140F72017  0x000000000015E570  UNIT_RENDERER::unit_render+5F7  src/game/display/units/unit_render.cpp(991)
+0x00000001420CB859  0x000000000015E690  Gfx::Viewport::Render+C29  src/core/graphics/viewport.cpp(205)
+0x0000000142066354  0x000000000015E6F0  Gfx::Graphics::Render+314  src/core/graphics/graphics.cpp(939)
+0x00000001419AAD04  0x000000000015E9E0  UI::UI_RADAR_MAP::generate+9D4  src/game/UI/ui_radar.cpp(1249)
+0x0000000140EB7654  0x000000000015EA10  DISPLAY::GAME_GFX::BattleRenderFirstTime+D4  src/game/display/game_gfx.cpp(1853)
+0x000000014110542F  0x000000000015EB00  BATTLE_GAME_HANDLER::display_draw+9F  src/game/game_battle_handler.cpp(1104)
+0x000000014131D274  0x000000000015F080  handler_run_loop+DB4  src/game/romans_event_handler.cpp(771)
+0x00000001400C6019  0x000000000015F6A0  WinMainInner+2509  src/game/romans.cpp(1603)
+0x00000001400C7E21  0x000000000015FAF0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x00000001400C354A  0x000000000015FF10  WinMain+AEA  src/game/romans.cpp(698)
+0x0000000142338B49  0x000000000015FF50  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FFE2440CDF7  0x000000000015FF80  BaseThreadInitThunk+17
+0x00007FFE260DEE4C  0x000000000015FFD0  RtlUserThreadStart+2C
+
+Scripting
+  VMs: Lua=up Squirrel=up
+  Phase: CampaignStart
+  Handler: <none executing>
+  Native modules: 0
+  Script log: last 18 of 18 (0 dropped)
+    campaign_hud: season uisprite:2:42 33x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:41 32x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:42 33x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:41 32x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:42 33x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:41 32x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:42 33x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:41 32x32, coin uisprite:2:60 14x24
+     
+    campaign_hud: season uisprite:2:42 33x32, coin uisprite:2:60 14x24
+     
+
+
