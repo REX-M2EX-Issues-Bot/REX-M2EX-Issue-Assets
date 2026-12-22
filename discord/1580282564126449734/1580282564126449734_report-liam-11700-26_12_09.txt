@@ -1,0 +1,77 @@
+Wed Dec  9 12:49:42 2026
+Build: development x64 4fb3cf725 (Dec  7 2026 00:10:13)
+Symbols: XDB loaded (git: 4fb3cf7257646e002cb)
+Signature: VALID (official REX)
+Logging: enabled
+Processor: Architecture = 9, level = 6, rev = 9702, mask = FFFFF
+OS: maj = 10, min = 0, build = 26300, ''
+
+Address: 00000001408FF736  0001:008FE736  C:\Program Files (x86)\Steam\steamapps\common\Rome Total War Gold\REX.exe
+Exception C0000005  EXCEPTION_ACCESS_VIOLATION
+GetLastError() = 00000003(3), errno = 9
+
+Registers
+RAX=0000000099E5CFC8  RBX=000002F9ECAE0000  RCX=0000000000000001  RDX=0000000000000000
+RSI=0000000043018900  RDI=000002F9E8CBBD00  R8=0000000000000001   R9=000000000000007B
+R10=000002F9F01A53D0  R11=000000000015DF50  R12=0000000000000000  R13=0000000142959F01
+R14=000000014294DD10  R15=0000000142BDA410
+RIP=00000001408FF736
+RSP=000000000015E000  RBP=000000000015EED0
+DS=002B  ES=002B  FS=0053  GS=002B
+Flags=00010297
+
+Faulting address: 0000000000000090 (read)
+Bytes at RIP: 80 BA 90 00 00 00 00 74 1A C5 CA 5C C7 C5 FA 59
+
+
+Stack
+0x00000001408FF736  0x000000000015E0B0  UNIT_RENDERER::unit_render+236  src/game_rtw/display/units/unit_render.cpp(840)
+0x0000000140909698  0x000000000015E290  UNIT_DISPLAY::render+398  src/game_rtw/display/unit_display.cpp(205)
+0x000000014080033C  0x000000000015EDC0  DISPLAY_MANAGER_ITEM::render_frame+E3C  src/game_rtw/display/display_manager_item.cpp(918)
+0x0000000140BAE27E  0x000000000015F170  handler_run_loop+AFE  src/game_rtw/romans_event_handler.cpp(777)
+0x0000000141254F00  0x000000000015F780  WinMainInner+1F30  src/game_rtw/romans.cpp(1508)
+0x0000000141259411  0x000000000015FBD0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x0000000141252C64  0x000000000015FF10  WinMain+DA4  src/game_rtw/romans.cpp(589)
+0x0000000141E9C679  0x000000000015FF50  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FF97558DDA7  0x000000000015FF80  BaseThreadInitThunk+17
+0x00007FF976879C5C  0x000000000015FFD0  RtlUserThreadStart+2C
+
+Stack
+0x00000001408FF736  0x000000000015E0B0  UNIT_RENDERER::unit_render+236  src/game_rtw/display/units/unit_render.cpp(840)
+0x0000000140909698  0x000000000015E290  UNIT_DISPLAY::render+398  src/game_rtw/display/unit_display.cpp(205)
+0x000000014080033C  0x000000000015EDC0  DISPLAY_MANAGER_ITEM::render_frame+E3C  src/game_rtw/display/display_manager_item.cpp(918)
+0x0000000140BAE27E  0x000000000015F170  handler_run_loop+AFE  src/game_rtw/romans_event_handler.cpp(777)
+0x0000000141254F00  0x000000000015F780  WinMainInner+1F30  src/game_rtw/romans.cpp(1508)
+0x0000000141259411  0x000000000015FBD0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x0000000141252C64  0x000000000015FF10  WinMain+DA4  src/game_rtw/romans.cpp(589)
+0x0000000141E9C679  0x000000000015FF50  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FF97558DDA7  0x000000000015FF80  BaseThreadInitThunk+17
+0x00007FF976879C5C  0x000000000015FFD0  RtlUserThreadStart+2C
+
+Scripting
+  VMs: Lua=up Squirrel=up
+  Phase: CampaignStart
+  Handler: <none executing>
+  Native modules: 0
+  Script log: last 20 of 20 (0 dropped)
+    ui.tools: no tool has registered (::uiTools not found)
+     
+    campaign_hud: season uisprite:7:68 32x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:69 33x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:68 32x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:69 33x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:68 32x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:69 33x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:68 32x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:69 33x32, coin uisprite:7:99 19x20
+     
+    campaign_hud: season uisprite:7:68 32x32, coin uisprite:7:99 19x20
+     
+
