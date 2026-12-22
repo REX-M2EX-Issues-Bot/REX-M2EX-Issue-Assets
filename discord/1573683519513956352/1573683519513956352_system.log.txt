@@ -1,0 +1,2260 @@
+06:54:26.215 [network.game] [info] AllowP2PPacketRelay(true) returned: true
+06:54:26.220 [system.rpt] [info] 
+==== error log start, build date: Nov  6 2026 9780f96c3 ===
+
+06:54:26.220 [system.rpt] [info] 
+==== message log start, build date: Nov  6 2026 9780f96c3 ===
+
+06:54:26.220 [system.rpt] [info] 
+==== campaign ai log start, build date: Nov  6 2026 9780f96c3 ===
+
+06:54:26.220 [system.rpt] [info] 
+==== battle ai log start, build date: Nov  6 2026 9780f96c3 ===
+
+06:54:26.220 [system.rpt] [info] 
+==== scrolls log start, build date: Nov  6 2026 9780f96c3 ===
+
+06:54:26.593 [system.rpt] [info] 
+==== signature: VALID (official REX) ===
+
+06:54:26.607 [system.rpt] [info] Steam language: english -> 1
+
+06:54:26.607 [system.rpt] [info] Loading string table: data/text/english/shared.txt
+
+06:54:26.608 [system.rpt] [info] Loading string table: data/text/english/tooltips.txt
+
+06:54:26.609 [system.rpt] [info] Loading string table: data/text/english/battle.txt
+
+06:54:26.610 [system.rpt] [info] Loading string table: data/text/english/strat.txt
+
+06:54:26.613 [system.rpt] [info] Loading string table: data/text/english/diplomacy.txt
+
+06:54:26.615 [system.rpt] [info] Loading string table: data/text/english/battle_ed.txt
+
+06:54:26.616 [system.rpt] [info] Loading string table: data/text/english/menu_english.txt
+
+06:54:26.617 [system.rpt] [info] Loading string table: data/text/english/expanded_bi.txt
+
+06:54:26.619 [system.rpt] [info] Loading string table: data/text/english/shortcut.txt
+
+06:54:26.658 [core.gfx] [info] DeviceManager: adapter[0]: Intel(R) UHD Graphics (128 MB VRAM)
+06:54:26.769 [core.gfx] [warning] DeviceManager: no ID3D11InfoQueue, debug layer not loaded (SDK layers missing?), API validation is OFF
+06:54:26.775 [core.gfx] [info] DeviceManager: created successfully (D3D11, FL 11_0)
+06:54:27.192 [system.rpt] [info] SOUND(Miles) available providers:
+
+06:54:27.192 [system.rpt] [info]     provider: 'Miles Built-in 3D'
+
+06:54:27.193 [system.rpt] [info] SOUND(Miles): initialised provider 'Miles Built-in 3D' 72 3D channels 8 2D channels
+
+06:54:27.193 [system.rpt] [info] Intel(R) UHD Graphics (DXGI)
+
+06:54:27.193 [core.gfx] [info] DeviceManager::setMode: 1280x720 type=1 vsync=false
+06:54:27.193 [core.gfx] [info] DeviceManager::setMode: borderless resolved to 1280x720
+06:54:27.195 [system.rpt] [info] sprites_close()...
+06:54:27.195 [system.rpt] [info] ..sprites_close()
+
+06:54:27.195 [system.rpt] [info] sprites_open()...
+06:54:27.196 [system.rpt] [info] Entering new video mode with 7570258KB available Video memory.
+
+06:54:27.201 [ui.gui] [error] UiHost: no script VM, the HD UI will not run
+06:54:27.210 [system.rpt] [info] Libs: bell curve table size was 4000 bytes.
+
+06:54:27.225 [script.lua] [info] LuaJIT state up: LuaJIT 2.1.1787165859
+06:54:27.226 [script.loader.squirrel] [info] Squirrel require() routed through the VFS (root script)
+06:54:27.227 [script.squirrel] [info] Quirrel VM up: 4.41.0
+06:54:27.235 [script.runtime.lua] [info] Lua runtime surface up: persistent table, EOP math.random semantics kept (LuaJIT's own stream), randomseed and clock/env calls logged on first use
+06:54:27.251 [script.runtime.squirrel] [info] Squirrel runtime surface up: events / registries / game / persistent published to the root table, the bindings table and as game.* modules; rand() on the script RNG; datetime/system clock+env calls logged on first use
+06:54:27.251 [script.phase] [info] phase ProcessInit -> DataBuild
+06:54:27.252 [script.runtime] [info] no EOP-Lua plugin: neither eopdata/eopscripts/luapluginscript.lua nor youneuoy_data/plugins/lua/luapluginscript.lua is present. Nothing to load, not an error.
+06:54:27.252 [script.lualibs] [info] package.preload: unicode, socket, socket.core, mime, mime.core (built-in x64, ahead of package.cpath)
+06:54:27.252 [script.loader.lua] [info] require() routed through the VFS (root eopdata/eopscripts)
+06:54:27.252 [script.runtime] [info] loading Squirrel plugin 'base' (script/manifest.nut, entry main -> script/main.nut)
+06:54:27.253 [script.runtime] [info] script runtime: phase DataBuild, lua up, squirrel up, eop entry (none), squirrel plugins base
+06:54:27.253 [system.rpt] [info] init_once_only : timestamps
+
+06:54:27.290 [system.rpt] [info] FONT METRICS: ppem=22
+
+06:54:27.290 [system.rpt] [info]   ls=25 asc=20
+06:54:27.290 [system.rpt] [info]  desc=-5 sw=6
+06:54:27.290 [system.rpt] [info]  bw=44 bh=29
+06:54:27.290 [system.rpt] [info]  cell_asc=22
+
+06:54:27.292 [core.font] [info] Font fallback: filled 4 missing glyphs
+06:54:27.294 [core.font] [info] Font fallback: filled 121 missing glyphs
+06:54:27.335 [system.rpt] [info] FONT METRICS: ppem=16
+
+06:54:27.335 [system.rpt] [info]   ls=18 asc=15
+06:54:27.335 [system.rpt] [info]  desc=-4 sw=4
+06:54:27.335 [system.rpt] [info]  bw=33 bh=24
+06:54:27.335 [system.rpt] [info]  cell_asc=18
+
+06:54:27.336 [core.font] [info] Font fallback: filled 4 missing glyphs
+06:54:27.338 [core.font] [info] Font fallback: filled 121 missing glyphs
+06:54:27.367 [system.rpt] [info] FONT METRICS: ppem=14
+
+06:54:27.367 [system.rpt] [info]   ls=16 asc=13
+06:54:27.367 [system.rpt] [info]  desc=-4 sw=4
+06:54:27.367 [system.rpt] [info]  bw=29 bh=21
+06:54:27.367 [system.rpt] [info]  cell_asc=16
+
+06:54:27.369 [core.font] [info] Font fallback: filled 4 missing glyphs
+06:54:27.371 [core.font] [info] Font fallback: filled 121 missing glyphs
+06:54:27.386 [system.rpt] [info] FONT METRICS: ppem=18
+
+06:54:27.386 [system.rpt] [info]   ls=22 asc=19
+06:54:27.386 [system.rpt] [info]  desc=-4 sw=6
+06:54:27.386 [system.rpt] [info]  bw=27 bh=24
+06:54:27.386 [system.rpt] [info]  cell_asc=19
+
+06:54:27.389 [core.font] [info] Font fallback: filled 128 missing glyphs
+06:54:27.403 [system.rpt] [info] FONT METRICS: ppem=14
+
+06:54:27.403 [system.rpt] [info]   ls=17 asc=15
+06:54:27.403 [system.rpt] [info]  desc=-3 sw=5
+06:54:27.403 [system.rpt] [info]  bw=21 bh=18
+06:54:27.403 [system.rpt] [info]  cell_asc=14
+
+06:54:27.406 [core.font] [info] Font fallback: filled 128 missing glyphs
+06:54:27.419 [system.rpt] [info] FONT METRICS: ppem=10
+
+06:54:27.419 [system.rpt] [info]   ls=12 asc=11
+06:54:27.419 [system.rpt] [info]  desc=-3 sw=4
+06:54:27.419 [system.rpt] [info]  bw=16 bh=14
+06:54:27.419 [system.rpt] [info]  cell_asc=11
+
+06:54:27.422 [core.font] [info] Font fallback: filled 128 missing glyphs
+06:54:27.425 [system.rpt] [info] init_once_only : tetris_set :time_taken 0.036466 - total 0.036466
+
+06:54:27.425 [system.rpt] [info] init_once_only : physical grid clear : time_taken 0.000002 - total 0.036468
+
+06:54:27.429 [system.rpt] [info] init_once_only : solar_system :time_taken 0.00076 - total 0.037228
+
+06:54:27.429 [system.rpt] [info] init_once_only : beliefs :time_taken 0.000018 - total 0.037245
+
+06:54:27.429 [system.rpt] [info] Loading string table: data/text/english/climates.txt
+
+06:54:27.430 [system.rpt] [info] 12 climates
+
+06:54:27.430 [system.rpt] [info] init_once_only : climates :time_taken 0.00022 - total 0.037466
+
+06:54:27.431 [system.rpt] [info] descr_caps_ex.txt: geography_source = text
+
+06:54:27.431 [system.rpt] [info] descr_caps_ex.txt: enable_file_toggles = true
+
+06:54:27.431 [system.rpt] [info] descr_toggles_ex.txt: section 'AERIAL_MAP', 2 configurations, default 'enhanced'
+
+06:54:27.431 [system.rpt] [info] descr_toggles_ex.txt: section 'BATTLE_TERRAIN', 2 configurations, default 'enhanced'
+
+06:54:27.431 [system.rpt] [info] descr_toggles_ex.txt: section 'BATTLE_GROUND_COVER', 2 configurations, default 'enhanced'
+
+06:54:27.431 [system.rpt] [info] descr_toggles_ex.txt: section 'BATTLE_WATER', 2 configurations, default 'enhanced'
+
+06:54:27.431 [system.rpt] [info] GEOGRAPHY::CLIMATE_DB : battle terrain 'classic' - tiling 1, anti_tiling false, smooth_blend 0, normal_strength 1.00
+
+06:54:27.431 [system.rpt] [info] GEOGRAPHY::CLIMATE_DB : battle terrain 'classic' - far_tiling 0, far_tiling_range 150 600
+
+06:54:27.988 [system.rpt] [info] init_once_only : ground_type_manager :time_taken 0.117908 - total 0.155374
+
+06:54:27.988 [system.rpt] [info] init_once_only : ground_type_db :time_taken 0.000002 - total 0.155375
+
+06:54:27.988 [system.rpt] [info] init_once_only : ground_feature_placement :time_taken 0.000001 - total 0.155376
+
+06:54:27.988 [system.rpt] [info] init_once_only : settlement_placement :time_taken 0.000001 - total 0.155377
+
+06:54:27.988 [system.rpt] [info] init_once_only : river_placement :time_taken 0.000006 - total 0.155383
+
+06:54:27.989 [system.rpt] [info] init_once_only : general_feature_placement :time_taken 0.000073 - total 0.155456
+
+06:54:27.989 [system.rpt] [info] init_once_only : aerial_map_base_db :time_taken 0.000043 - total 0.155499
+
+06:54:27.993 [system.rpt] [info] init_once_only : CULTURE_DB :time_taken 0.000779 - total 0.156278
+
+06:54:27.993 [system.rpt] [info] init_once_only : ambient_settlement_placement :time_taken 0.000067 - total 0.156345
+
+06:54:27.993 [system.rpt] [info] init_once_only : water_surface_db :time_taken 0.000049 - total 0.156395
+
+06:54:27.993 [system.rpt] [info] init_once_only : init_senate_missions :time_taken 0.000042 - total 0.156436
+
+06:54:27.994 [system.rpt] [info] init_once_only : win conditions init :time_taken 0.000025 - total 0.156462
+
+06:54:27.994 [system.rpt] [info] init_once_only : projectile_db :time_taken 0.000046 - total 0.156508
+
+06:54:27.995 [system.rpt] [info] 2 animals in database.
+06:54:27.995 [system.rpt] [info] init_once_only : animal_db :time_taken 0.00026 - total 0.156767
+
+06:54:27.995 [system.rpt] [info] init_once_only : animal_db :time_taken 0.000001 - total 0.156768
+
+06:54:27.995 [system.rpt] [info] init_once_only : building_vegetation_db :time_taken 0.000028 - total 0.156796
+
+06:54:27.995 [system.rpt] [info] 3 ships in database
+
+06:54:27.995 [system.rpt] [info] init_once_only : ship_db :time_taken 0.000026 - total 0.156822
+
+06:54:27.995 [system.rpt] [info] Loading string table: data/text/english/event_titles.txt
+
+06:54:27.996 [system.rpt] [info] Loading string table: data/text/english/event_strings.txt
+
+06:54:28.001 [system.rpt] [info] init_once_only : event_image_db :time_taken 0.001196 - total 0.158018
+
+06:54:28.033 [data.log] [info] anim control cache: 4019 hits, 0 baked
+06:54:28.034 [system.rpt] [info] init_once_only : anim_db :time_taken 0.006931 - total 0.164949
+
+06:54:28.035 [system.rpt] [info] init_once_only : MODEL_DB :time_taken 0.000172 - total 0.165121
+
+06:54:28.041 [system.rpt] [info] 17 mounts in database.
+06:54:28.041 [system.rpt] [info] init_once_only : mount_db :time_taken 0.001425 - total 0.166547
+
+06:54:28.045 [system.rpt] [info] Removing frame from animation with even number of frames.
+
+06:54:28.048 [system.rpt] [info] Removing frame from animation with even number of frames.
+
+06:54:28.053 [system.rpt] [info] Removing frame from animation with even number of frames.
+
+06:54:28.057 [system.rpt] [info] Animation does not have rkeys or tkeys. Importing cas anims which are only basepose doesn't work...
+
+06:54:28.062 [system.rpt] [info] Animation does not have rkeys or tkeys. Importing cas anims which are only basepose doesn't work...
+
+06:54:28.063 [system.rpt] [info] init_once_only : engine_anim_db :time_taken 0.004517 - total 0.171064
+
+06:54:28.072 [game] [warning] OUTLINE_SEGMENT length is too short. Start: -0.824417, -0.038614. End: -0.824537, -0.037638
+06:54:28.072 [game] [warning] OUTLINE_SEGMENT length is too short. Start: -0.900257, -0.558070. End: -0.900267, -0.557617
+06:54:28.072 [game] [warning] OUTLINE_SEGMENT length is too short. Start: 0.565484, -0.987572. End: 0.565315, -0.988421
+06:54:28.082 [game] [warning] OUTLINE_SEGMENT length is too short. Start: -0.002858, 2.353641. End: -0.002090, 2.353641
+06:54:28.084 [system.rpt] [info] 15 siege engines in database
+
+06:54:28.084 [system.rpt] [info] init_once_only : engine_db :time_taken 0.00444 - total 0.175504
+
+06:54:28.084 [system.rpt] [info] descr_ex.txt: max_factions = 21
+
+06:54:28.084 [system.rpt] [info] descr_ex.txt: client_status_enable = false
+
+06:54:28.084 [system.rpt] [info] descr_ex.txt: unit_overlays = disabled
+
+06:54:28.084 [system.rpt] [info] Loading descr_caps_ex.txt
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: trade_fleet_source = capability
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: sprite_format = xml
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: items_source = text
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: portrait_pool = merged
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: enable_file_toggles = true
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: default_recruitment_slots = 1
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: resource_role_source = data_only
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: sea_trade_base_multiplier = 8
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: sea_trade_distance_exponent = 1
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: sea_trade_max_mp = 0
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: fog_of_war_shroud = vanilla
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: population_on_disband = true
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: population_on_recruit = true
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: population_normalise = false
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: brigand_order_scaling = true
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: player_adoption = true
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: child_birth_multiplier = 1
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: building_dismantle = timed
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: building_downgrade = enabled
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: building_sidegrade = enabled
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: convert_culture = enabled
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: convert_culture_cost_factor = 1
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: downgrade_cost_factor = 1
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: sidegrade_cost_factor = 1
+
+06:54:28.084 [system.rpt] [info] descr_caps_ex.txt: faction_unlock = all
+
+06:54:28.084 [data.sett_mech] [info] village: base=400 upgrade=400 min=400 max=1500
+06:54:28.084 [data.sett_mech] [info] town: base=400 upgrade=2000 min=400 max=3500
+06:54:28.084 [data.sett_mech] [info] large_town: base=2000 upgrade=6000 min=400 max=9000
+06:54:28.084 [data.sett_mech] [info] city: base=6000 upgrade=12000 min=400 max=18000
+06:54:28.084 [data.sett_mech] [info] large_city: base=12000 upgrade=24000 min=400 max=36000
+06:54:28.084 [data.sett_mech] [info] huge_city: base=24000 upgrade=10000000 min=400 max=72000
+06:54:28.085 [system.rpt] [info] Loading ui_sprite_sizes.txt
+
+06:54:28.085 [data.log] [info] =================== Initialise sprite registry ===================
+06:54:28.085 [system.rpt] [info] v7 XML: failed to open data/ui/battle.sd.xml
+
+06:54:28.086 [system.rpt] [info] v7 XML: loaded data/ui/shared2.sd.xml - 2 pages, 264 sprites
+
+06:54:28.086 [system.rpt] [info] v7 XML: failed to open data/ui/strat.sd.xml
+
+06:54:28.086 [system.rpt] [info] v7 XML: failed to open data/ui/overview.sd.xml
+
+06:54:28.086 [system.rpt] [info] v7 XML: failed to open data/ui/diplomacy_toolbar.sd.xml
+
+06:54:28.087 [system.rpt] [info] v7 XML: loaded data/ui/battle_ed.sd.xml - 1 pages, 25 sprites
+
+06:54:28.087 [system.rpt] [info] v7 XML: loaded data/ui/strat_ed.sd.xml - 1 pages, 41 sprites
+
+06:54:28.088 [system.rpt] [info] v7 XML: loaded data/ui/strat3.sd.xml - 4 pages, 259 sprites
+
+06:54:28.089 [system.rpt] [info] v7 XML: loaded data/ui/battle3.sd.xml - 3 pages, 108 sprites
+
+06:54:28.089 [system.rpt] [info] v7 XML: loaded data/ui/shared_editor.sd.xml - 1 pages, 36 sprites
+
+06:54:28.089 [system.rpt] [info] v7 XML: loaded data/ui/radar.sd.xml - 1 pages, 2 sprites
+
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:SMALL_FACTION_LOGO_QUADDI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:SMALL_FACTION_LOGO_LOMBARDI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:CONSTRUCTION_CARD_HIGHLIGHT), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:RECRUITMENT_CARD_HIGHLIGHT), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:SMALL_FACTION_LOGO_BURGUNDI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:SMALL_FACTION_LOGO_IAZYGES), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:SWIMMING_STATUS_ICON), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:SMALL_FACTION_LOGO_ROXOLANI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/shared2.rsd:SMALL_FACTION_LOGO_MARCOMANNI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:FACTION_LOGO_BURGUNDI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:FACTION_LOGO_MARCOMANNI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:HORDE_MODE_BUTTON_IMAGE_DISABLED), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:FACTION_LOGO_ROXOLANI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:FACTION_LOGO_LOMBARDI), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:HORDE_MODE_BUTTON_IMAGE), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:FACTION_LOGO_IAZYGES), defaulting to index 0
+06:54:28.089 [ui.sprite] [warning] Unresolved sprite definition(ui/strat3.rsd:FACTION_LOGO_QUADDI), defaulting to index 0
+06:54:28.089 [data.log] [info] ============= Finished sprite registry initialisation ============
+06:54:28.090 [system.rpt] [info] init_once_only : faction_db :time_taken 0.001278 - total 0.176782
+
+06:54:28.090 [system.rpt] [info] Loading string table: data/text/english/export_units.txt
+
+06:54:28.097 [system.rpt] [info] Loading descr_custom_battle_categories.txt
+
+06:54:28.097 [system.rpt] [info] descr_custom_battle_categories.txt: category 'no_siege_engines' = 16 units
+
+06:54:28.097 [system.rpt] [info] descr_custom_battle_categories.txt: category 'CWB' = 25 units
+
+06:54:28.097 [system.rpt] [info] descr_custom_battle_categories.txt: category '31k' = 16 units
+
+06:54:28.097 [system.rpt] [info] descr_custom_battle_categories.txt: category '31k_4_archers' = 16 units
+
+06:54:28.097 [system.rpt] [info] descr_custom_battle_categories.txt: category '31k_no_archers' = 52 units
+
+06:54:28.099 [system.rpt] [info] init_once_only : unit_db :time_taken 0.001964 - total 0.178746
+
+06:54:28.099 [system.rpt] [info] Loading string table: data/text/english/rebel_faction_descr.txt
+
+06:54:28.100 [system.rpt] [info] init_once_only : rebel_faction_db :time_taken 0.000289 - total 0.179035
+
+06:54:28.101 [system.rpt] [info] init_once_only : particle_db :time_taken 0.000039 - total 0.179074
+
+06:54:28.101 [system.rpt] [info] init_once_only : group_formations_db :time_taken 0.00017 - total 0.179244
+
+06:54:28.103 [system.rpt] [info] init_once_only : resource_db :time_taken 0.000307 - total 0.179551
+
+06:54:28.112 [system.rpt] [info] Loading string table: data/text/english/export_buildings.txt
+
+06:54:28.120 [system.rpt] [info] Loading string table: data/text/english/building_battle.txt
+
+06:54:28.641 [system.rpt] [info] BUILDING_DB OPENED, 39 tech tree entries, 795 battle-buildings, 895 infos
+
+06:54:28.642 [system.rpt] [info] init_once_only : building_db :time_taken 0.113924 - total 0.293475
+
+06:54:28.771 [system.rpt] [info] init_once_only : character_db :time_taken 0.027194 - total 0.32067
+
+06:54:28.772 [system.rpt] [info] Loading string table: data/text/english/export_VnVs.txt
+
+06:54:28.776 [system.rpt] [info] Break here
+06:54:28.776 [system.rpt] [info] Break here
+06:54:28.777 [system.rpt] [info] init_once_only : character_traits_db :time_taken 0.001184 - total 0.321854
+
+06:54:28.777 [system.rpt] [info] Loading string table: data/text/english/export_ancillaries.txt
+
+06:54:28.779 [core.assert] [error] DATA: src\game_rtw\env\string_recognition.cpp(4652)
+Combat_V_Romans is not a culture in descr_cultures.txt or a faction in descr_sm_factions.txt
+06:54:28.780 [system.rpt] [info] init_once_only : ancillaries_db :time_taken 0.000704 - total 0.322558
+
+06:54:28.784 [system.rpt] [info] Loading string table: data/text/english/export_advice.txt
+
+06:54:28.813 [system.rpt] [info] Loading string table: data/text/english/export_prologue.txt
+
+06:54:28.818 [system.rpt] [info] init_once_only : advice_db :time_taken 0.008011 - total 0.330569
+
+06:54:28.818 [system.rpt] [info] Loading string table: data/text/english/landmarks.txt
+
+06:54:28.819 [system.rpt] [info] init_once_only : wonders_db :time_taken 0.000168 - total 0.330737
+
+06:54:28.819 [system.rpt] [info] init_once_only : sundry_db :time_taken 0.000036 - total 0.330773
+
+06:54:28.819 [system.rpt] [info] Loading string table: data/text/english/names.txt
+
+06:54:28.825 [system.rpt] [info] init_once_only : names_db :time_taken 0.001296 - total 0.332069
+
+06:54:28.972 [system.rpt] [info] init_once_only : settlement_plan_db :time_taken 0.031146 - total 0.363215
+
+06:54:28.972 [system.rpt] [info] init_once_only : spying_info_db :time_taken 0.000002 - total 0.363217
+
+06:54:28.983 [system.rpt] [info] init_once_only : daytypes_db :time_taken 0.002231 - total 0.365448
+
+06:54:28.983 [system.rpt] [info] init_once_only : landscape manager :time_taken 0.000004 - total 0.365452
+
+06:54:28.991 [system.rpt] [info] init_once_only : vegetation_db :time_taken 0.001615 - total 0.367068
+
+06:54:28.991 [system.rpt] [info] init_once_only : terrain_generation :time_taken 0.000046 - total 0.367114
+
+06:54:28.991 [system.rpt] [info] SOUND_DB::open (use_pack=1) ...
+
+06:54:28.991 [system.rpt] [info] Sound(pack): opened idx 'data/sounds/Music.idx'
+
+06:54:28.991 [system.rpt] [info] Sound(pack): opened dat 'data/sounds/Music.dat', 0 records
+
+06:54:28.991 [system.rpt] [info] Sound(pack): opened idx 'data/sounds/SFX.idx'
+
+06:54:28.991 [system.rpt] [info] Sound(pack): opened dat 'data/sounds/SFX.dat', 0 records
+
+06:54:28.993 [system.rpt] [info] Sound(pack): opened idx 'data/sounds/Voice1.idx'
+
+06:54:28.993 [system.rpt] [info] Sound(pack): opened dat 'data/sounds/Voice1.dat', 0 records
+
+06:54:29.012 [system.rpt] [info] Sound(pack): opened idx 'data/sounds/Voice2.idx'
+
+06:54:29.012 [system.rpt] [info] Sound(pack): opened dat 'data/sounds/Voice2.dat', 0 records
+
+06:54:29.031 [system.rpt] [info] Sound(pack): opened idx 'data/sounds/Voice3.idx'
+
+06:54:29.031 [system.rpt] [info] Sound(pack): opened dat 'data/sounds/Voice3.dat', 0 records
+
+06:54:29.060 [system.rpt] [info] Sound(pack): loaded 14674 samples total
+
+06:54:29.061 [system.rpt] [info] Sound(pack): IOManager sound index built, 0 entries
+
+06:54:29.153 [system.rpt] [info] events pack loaded (v48): data/sounds/events
+
+06:54:29.153 [system.rpt] [info] SOUND_DB: load_descr_pack => OK
+
+06:54:29.154 [system.rpt] [info] legacy events pack: overlaid structure daytime definitions
+
+06:54:29.154 [system.rpt] [info] SOUND_DB: result=1 (text=0, pack=1, mod=0)
+
+06:54:29.154 [system.rpt] [info] SOUND_DB 537 misc events
+
+06:54:29.154 [system.rpt] [info] SOUND_DB 9591 sound bank events
+
+06:54:29.154 [system.rpt] [info] Battle water: configuration 'classic', classic water
+
+06:54:29.154 [system.rpt] [info] Loading descr_ex.txt
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: superfaction_min_regions = 7
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: camera_min_height = 0.10
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: camera_max_height = 100.00
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: allow_underwater_camera = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: snap_battle_camera = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: battle_time_multiplier = 1.00
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: hide_age = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: hide_upgrade_pop = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: disable_console = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: minimum_load_time = 0
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: easy_nightfight = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: one_watchtower_per_general_per_turn = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: one_fort_per_general_per_turn = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: free_upkeep_cheap_first = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: protectorate_invasions_enable = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: client_status_enable = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: bribe_armies = true
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: bribe_settlements = true
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: bribe_cost_army = 1.00
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: bribe_cost_settlement = 1.00
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: horde_initial_xp = 0
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: horde_initial_armor = 0
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: horde_initial_weapon = 0
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_age_before_death = 127
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: old_age = 60
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_age = 120
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_age_of_child = 10
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: age_of_manhood = 16
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: daughters_age_of_consent = 12
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: daughters_retirement_age = 60
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_age_for_marriage_for_male = 75
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_age_for_marriage_for_female = 50
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: age_difference_min = -10
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: age_difference_max = 30
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: parent_to_child_min_age_diff = 12
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: min_adoption_age = 20
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_adoption_age = 30
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_age_for_conception = 50
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_num_ancillaries = 8
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: max_num_children = 4
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: range_indicator_colour = 60 200 255
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: range_indicator_peak_alpha = 0.670
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: range_indicator_floor_alpha = 0.020
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: range_indicator_falloff = 0.300
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: range_indicator_fuzz = 0.0080
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: lens_flare = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: solar_lighting = true
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: cloud_drift_speed = 30.000
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: cloud_sunset_rim_strength = 0.450
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: torch_bearer_ratio = 0.250
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: torch_bearer_ratio_max = 0.500
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: blood_pool_limit = 192
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: corpse_limit = 1600
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: min_rightclick_drag = 0
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: unit_flash_duration = 5
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: unit_flash_frequency = 5
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: unknown keyword 'unit_flash_intensity', skipping
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: space_unit_highlight = true
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: alternate_battle_ui_flash = true
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: highlight_faction_colour = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: highlight_own_colour = 0 255 0
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: highlight_allied_colour = 0 0 255
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: highlight_enemy_colour = 255 0 0
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: highlight_alpha = 80
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: show_unit_card_always = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: show_general_card_always = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: show_unit_card_size = 0.9
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: ground_albedo_scale = 1.000
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: water_corpses = sink
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: water_corpse_sink_delay = 8.00
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: water_corpse_sink_speed = 0.25
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: water_corpse_drift = 0.50
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: water_death_anim_swell = true
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: animated_script_models = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: road_wagon_shadows = true
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: strat_move_cuts_idle = false
+
+06:54:29.154 [system.rpt] [info] descr_ex.txt: pass_through_neutral_armies = false
+
+06:54:29.154 [system.rpt] [info] init_once_only : sound :time_taken 0.034502 - total 0.401616
+
+06:54:29.154 [system.rpt] [info] MUSIC: init_events bank=000002bbd96b1080 culture=0
+
+06:54:29.154 [system.rpt] [info] MUSIC: state MUSIC_BATTLE_CUSTOM has NO event for culture 0
+
+06:54:29.154 [system.rpt] [info] MUSIC: state MUSIC_STRATMAP_WINTER has NO event for culture 0
+
+06:54:29.154 [system.rpt] [info] MUSIC: state MUSIC_CITY has NO event for culture 0
+
+06:54:29.154 [system.rpt] [info] init_once_only : music :time_taken 0.000003 - total 0.401619
+
+06:54:29.155 [system.rpt] [info] Loading string table: data/text/english/cursor_action_tooltips.txt
+
+06:54:29.163 [system.rpt] [info] MUSIC: Changing state to MUSIC_NONE
+
+06:54:29.163 [system.rpt] [info] No subtitles specified for FMV data/fmv/atvi_spinning_logo_640x480.wmv
+
+06:54:29.174 [system.rpt] [info] 
+*** Event handler close complete, available texture mem is 7691176244. ***
+
+06:54:29.174 [system.rpt] [info] 
+
+06:54:29.174 [core.gfx] [info] DeviceManager::setMode: 1280x720 type=1 vsync=false
+06:54:29.174 [core.gfx] [info] DeviceManager::setMode: borderless resolved to 1280x720
+06:54:29.176 [system.rpt] [info] sprites_close()...
+06:54:29.176 [system.rpt] [info] ..sprites_close()
+
+06:54:29.176 [system.rpt] [info] sprites_open()...
+06:54:29.176 [system.rpt] [info] Entering new video mode with 7510914KB available Video memory.
+
+06:54:29.178 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:54:29.212 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=56x29 (logical=44x29, ratio=1.27x1.00), phys_ascent=22, physLineSpacing=24 (logical=25), physAdv['W']=26 (logical=21, expected=26.2)
+06:54:29.213 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:29.241 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=40x22 (logical=33x24, ratio=1.21x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=19 (logical=15, expected=18.8)
+06:54:29.242 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:29.272 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=36x21 (logical=29x21, ratio=1.24x1.00), phys_ascent=16, physLineSpacing=15 (logical=16), physAdv['W']=17 (logical=13, expected=16.2)
+06:54:29.273 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:29.287 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=34x22 (logical=27x24, ratio=1.26x0.92), phys_ascent=17, physLineSpacing=21 (logical=22), physAdv['W']=23 (logical=18, expected=22.5)
+06:54:29.288 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:29.300 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=27x17 (logical=21x18, ratio=1.29x0.94), phys_ascent=13, physLineSpacing=16 (logical=17), physAdv['W']=18 (logical=14, expected=17.5)
+06:54:29.305 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:29.318 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=19x14 (logical=16x14, ratio=1.19x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=13 (logical=10, expected=12.5)
+06:54:29.319 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:29.324 [system.rpt] [info] FMV create: RenderFile('data/fmv/atvi_spinning_logo_640x480.wmv')
+
+06:54:29.334 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> ACCEPT
+
+06:54:29.417 [system.rpt] [info] VIDEO_CLIP_SPRITE::SetMediaType called
+
+06:54:29.417 [system.rpt] [info]   format: D3DFMT=88, bpp=4
+
+06:54:29.417 [system.rpt] [info]   source: 640x480, pitch=2560
+
+06:54:29.420 [system.rpt] [info] 
+Texture Load Succeeded: pass 0 , texture memload 0.
+
+06:54:29.420 [system.rpt] [info] Texture mem load (in kb): (unresizeable)        0, TRP_SPRITES          0, TRP_UNIT_MODELS        0.
+
+06:54:29.420 [system.rpt] [info] Texture mem load (in kb): TRP_LANDSCAPE         0, TRP_BUILDINGS        0, TRP_CLOUDS             0.
+
+06:54:29.420 [system.rpt] [info] Texture mem load (in kb): TRP_SHADOWS           0.
+
+06:54:29.420 [system.rpt] [info] 
+
+06:54:29.420 [system.rpt] [info] 
+*** Event handler open complete, available texture mem is 7703673140. ***
+
+06:54:29.420 [system.rpt] [info] 
+
+06:54:29.488 [ui.gui] [info] init_render
+06:54:29.488 [ui.gui] [info] StdGuiRender::init_render: phys res 1280x720 == log res
+06:54:29.488 [ui.gui] [info] fonts: derived from data/descr_font_db.txt (2 faces, 6 fonts)
+06:54:29.488 [ui.gui] [info] init fonts
+06:54:29.489 [ui.gui] [info] gui: inited inscriptions support, cache_tex=1024x1024, reserve=1024
+06:54:29.489 [ui.gui] [info] gen_sys_tex: uses dynamic sz=1024,128 due to refHRes:i=1080 and screen size 1280x720
+06:54:29.489 [ui.gui] [info] load font: 0 fonts/times.ttf
+06:54:29.490 [ui.gui] [info] loaded font file <data/fonts/times.ttf> for 1.50 ms
+06:54:29.491 [ui.gui] [info] load font: 1 fonts/verdana.ttf
+06:54:29.491 [ui.gui] [info] loaded font file <data/fonts/verdana.ttf> for 0.60 ms
+06:54:29.492 [ui.gui] [info] init fonts OK
+06:54:29.493 [ui.frp] [info] [FRP] 'darg' graph shutdown (is_closing_vm = false): 6 nodes total
+06:54:29.493 [ui.frp] [info] [FRP] 'darg' shutdown(closing=false) finished in 1 ms, 6 nodes remaining
+06:54:29.494 [ui.frp] [info] [FRP] 'darg' graph shutdown (is_closing_vm = false): 6 nodes total
+06:54:29.494 [ui.frp] [info] [FRP] 'darg' shutdown(closing=false) finished in 0 ms, 6 nodes remaining
+06:54:29.501 [ui.gui] [info] UiHost: scene running (ui.main)
+06:54:31.777 [core.gfx] [info] FrameStats: 1 draws, 2 prims, 0 state chg, 22 cache hits, 0 RT sw | 72.37288911573725 fps, PCIe 1.158434458654913 MB/s | PCIe/frame 0.0160064697265625 MB = vtx 0.0001220703125 + idx 0 + const 0.0158843994140625 + tex 0 + vbuf 0 + texel 0 | VRAM geom 0.000133514404296875 MB (lie?) | biggest dyn draw 0.0001220703125 MB (stride 32, 4 verts), 1 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psLights=0.2KB(1) psScene=0.2KB(1) psDraw=0.1KB(1) psUi2D=0.0KB(1) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=0.3KB(1) vpBatch=0.3KB(1) vpDraw=0.4KB(1) | dyn by stride: 32=0.0MB(1) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0 ms, 0 lights, 0 idx | delta vs last: draws 1, prims 2
+06:54:33.846 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:54:33.851 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:54:33.851 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:54:33.851 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:54:33.851 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:54:33.851 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:54:33.854 [system.rpt] [info] MUSIC: Changing state to MUSIC_NONE
+
+06:54:33.854 [system.rpt] [info] No subtitles specified for FMV data/fmv/rome_title.wmv
+
+06:54:33.855 [system.rpt] [info] FMV create: RenderFile('data/fmv/rome_title.wmv')
+
+06:54:33.858 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.862 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.904 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> ACCEPT
+
+06:54:33.981 [system.rpt] [info] VIDEO_CLIP_SPRITE::SetMediaType called
+
+06:54:33.981 [system.rpt] [info]   format: D3DFMT=88, bpp=4
+
+06:54:33.981 [system.rpt] [info]   source: 512x384, pitch=2048
+
+06:54:35.490 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:54:35.495 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:54:35.495 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:54:35.500 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:54:35.500 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:54:35.500 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:54:35.503 [system.rpt] [info] 
+*** Event handler close complete, available texture mem is 7661680948. ***
+
+06:54:35.503 [system.rpt] [info] 
+
+06:54:35.503 [core.gfx] [info] DeviceManager::setMode: 1280x720 type=1 vsync=false
+06:54:35.503 [core.gfx] [info] DeviceManager::setMode: borderless resolved to 1280x720
+06:54:35.506 [system.rpt] [info] sprites_close()...
+06:54:35.506 [system.rpt] [info] ..sprites_close()
+
+06:54:35.506 [system.rpt] [info] sprites_open()...
+06:54:35.506 [system.rpt] [info] Entering new video mode with 7484038KB available Video memory.
+
+06:54:35.506 [system.rpt] [info] Loading string table: data/text/english/quotes.txt
+
+06:54:35.508 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:54:35.551 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=56x29 (logical=44x29, ratio=1.27x1.00), phys_ascent=22, physLineSpacing=24 (logical=25), physAdv['W']=26 (logical=21, expected=26.2)
+06:54:35.552 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:35.579 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=40x22 (logical=33x24, ratio=1.21x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=19 (logical=15, expected=18.8)
+06:54:35.580 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:35.610 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=36x21 (logical=29x21, ratio=1.24x1.00), phys_ascent=16, physLineSpacing=15 (logical=16), physAdv['W']=17 (logical=13, expected=16.2)
+06:54:35.611 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:35.623 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=34x22 (logical=27x24, ratio=1.26x0.92), phys_ascent=17, physLineSpacing=21 (logical=22), physAdv['W']=23 (logical=18, expected=22.5)
+06:54:35.624 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:35.636 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=27x17 (logical=21x18, ratio=1.29x0.94), phys_ascent=13, physLineSpacing=16 (logical=17), physAdv['W']=18 (logical=14, expected=17.5)
+06:54:35.636 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:35.648 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=19x14 (logical=16x14, ratio=1.19x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=13 (logical=10, expected=12.5)
+06:54:35.649 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:35.649 [system.rpt] [info] 
+Texture Load Succeeded: pass 0 , texture memload 524288.
+
+06:54:35.649 [system.rpt] [info] Texture mem load (in kb): (unresizeable)      524, TRP_SPRITES          0, TRP_UNIT_MODELS        0.
+
+06:54:35.649 [system.rpt] [info] Texture mem load (in kb): TRP_LANDSCAPE         0, TRP_BUILDINGS        0, TRP_CLOUDS             0.
+
+06:54:35.649 [system.rpt] [info] Texture mem load (in kb): TRP_SHADOWS           0.
+
+06:54:35.649 [system.rpt] [info] 
+
+06:54:35.649 [system.rpt] [info] 
+*** Event handler open complete, available texture mem is 7674407220. ***
+
+06:54:35.649 [system.rpt] [info] 
+
+06:54:35.677 [system.rpt] [info] FONT METRICS: ppem=16
+
+06:54:35.677 [system.rpt] [info]   ls=18 asc=15
+06:54:35.677 [system.rpt] [info]  desc=-4 sw=4
+06:54:35.677 [system.rpt] [info]  bw=33 bh=24
+06:54:35.677 [system.rpt] [info]  cell_asc=18
+
+06:54:35.679 [core.font] [info] Font fallback: filled 4 missing glyphs
+06:54:35.680 [core.font] [info] Font fallback: filled 121 missing glyphs
+06:54:35.710 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=30x22 (logical=33x24, ratio=0.91x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=14 (logical=15, expected=14.1)
+06:54:35.711 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:35.928 [system.rpt] [info] 
+*** Event handler close complete, available texture mem is 7648626996. ***
+
+06:54:35.928 [system.rpt] [info] 
+
+06:54:35.928 [core.gfx] [info] DeviceManager::setMode: 1280x720 type=1 vsync=false
+06:54:35.928 [core.gfx] [info] DeviceManager::setMode: borderless resolved to 1280x720
+06:54:35.932 [system.rpt] [info] sprites_close()...
+06:54:35.932 [system.rpt] [info] ..sprites_close()
+
+06:54:35.932 [system.rpt] [info] sprites_open()...
+06:54:35.932 [system.rpt] [info] Entering new video mode with 7481994KB available Video memory.
+
+06:54:35.933 [system.rpt] [info] expanded_bi: no campaign file for 'imperial_campaign', using main
+
+06:54:35.974 [system.rpt] [info] Loading string table: data/text/english/battle_descriptions.txt
+
+06:54:35.975 [system.rpt] [info] Loading string table: data/text/english/campaign_descriptions.txt
+
+06:54:35.980 [system.rpt] [info] FMV create: RenderFile('data/menu/dump0000.m1v')
+
+06:54:35.983 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> ACCEPT
+
+06:54:36.049 [system.rpt] [info] VIDEO_CLIP_SPRITE::SetMediaType called
+
+06:54:36.049 [system.rpt] [info]   format: D3DFMT=88, bpp=4
+
+06:54:36.049 [system.rpt] [info]   source: 512x384, pitch=2048
+
+06:54:36.062 [system.rpt] [info] opening FMV
+
+06:54:36.068 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:54:36.068 [system.rpt] [info] MUSIC: init_events bank=000002bbd96b1080 culture=0
+
+06:54:36.068 [system.rpt] [info] MUSIC: state MUSIC_BATTLE_CUSTOM has NO event for culture 0
+
+06:54:36.068 [system.rpt] [info] MUSIC: state MUSIC_STRATMAP_WINTER has NO event for culture 0
+
+06:54:36.068 [system.rpt] [info] MUSIC: state MUSIC_CITY has NO event for culture 0
+
+06:54:36.068 [system.rpt] [info] MUSIC: Changing state to MUSIC_FRONTEND
+
+06:54:36.068 [system.rpt] [info] MUSIC: play_sound for state MUSIC_FRONTEND => track valid=1
+
+06:54:36.069 [system.rpt] [info] SOUND(music): streaming 'data/sounds/music/Frontend2-Rome_HQ.mp3'
+
+06:54:36.104 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=56x29 (logical=44x29, ratio=1.27x1.00), phys_ascent=22, physLineSpacing=24 (logical=25), physAdv['W']=26 (logical=21, expected=26.2)
+06:54:36.105 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:36.137 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=40x22 (logical=33x24, ratio=1.21x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=19 (logical=15, expected=18.8)
+06:54:36.138 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:36.168 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=30x22 (logical=33x24, ratio=0.91x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=14 (logical=15, expected=14.1)
+06:54:36.169 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:36.198 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=36x21 (logical=29x21, ratio=1.24x1.00), phys_ascent=16, physLineSpacing=15 (logical=16), physAdv['W']=17 (logical=13, expected=16.2)
+06:54:36.199 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:36.212 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=34x22 (logical=27x24, ratio=1.26x0.92), phys_ascent=17, physLineSpacing=21 (logical=22), physAdv['W']=23 (logical=18, expected=22.5)
+06:54:36.213 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:36.225 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=27x17 (logical=21x18, ratio=1.29x0.94), phys_ascent=13, physLineSpacing=16 (logical=17), physAdv['W']=18 (logical=14, expected=17.5)
+06:54:36.226 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:36.237 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=19x14 (logical=16x14, ratio=1.19x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=13 (logical=10, expected=12.5)
+06:54:36.238 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:36.243 [system.rpt] [info] 
+Texture Load Succeeded: pass 0 , texture memload 24064320.
+
+06:54:36.243 [system.rpt] [info] Texture mem load (in kb): (unresizeable)    23331, TRP_SPRITES        734, TRP_UNIT_MODELS        0.
+
+06:54:36.243 [system.rpt] [info] Texture mem load (in kb): TRP_LANDSCAPE         0, TRP_BUILDINGS        0, TRP_CLOUDS             0.
+
+06:54:36.243 [system.rpt] [info] Texture mem load (in kb): TRP_SHADOWS           0.
+
+06:54:36.243 [system.rpt] [info] 
+
+06:54:36.254 [system.rpt] [info] Capture front buffer copy time 8
+
+06:54:36.254 [system.rpt] [info] 
+*** Event handler open complete, available texture mem is 7653468468. ***
+
+06:54:36.254 [system.rpt] [info] 
+
+06:54:36.381 [system.rpt] [info] sprites_bind: stage 0 lost texture 000002bbd933ad40 between queue and flush, rebound (output ok)
+
+06:54:36.779 [core.gfx] [info] FrameStats: 19 draws, 274 prims, 6 state chg, 146 cache hits, 0 RT sw | 139.5595640119232 fps, PCIe 4.550762760825803 MB/s | PCIe/frame 0.0326080322265625 MB = vtx 0.0167236328125 + idx 0 + const 0.0158843994140625 + tex 0 + vbuf 0 + texel 0 | VRAM geom 0.018291473388671875 MB (lie?) | biggest dyn draw 0.001953125 MB (stride 32, 64 verts), 19 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psLights=0.2KB(1) psScene=0.2KB(1) psDraw=0.1KB(1) psUi2D=0.0KB(1) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=0.3KB(1) vpBatch=0.3KB(1) vpDraw=0.4KB(1) | dyn by stride: 32=0.0MB(19) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0 ms, 0 lights, 0 idx | delta vs last: draws 18, prims 272
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS() setting battle result to none
+
+06:54:38.744 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.748 [system.rpt] [info] 
+battle phase is BP_NONE
+06:54:38.748 [system.rpt] [info] 
+sundry manager closed
+06:54:38.756 [system.rpt] [info] Loading string table: data/text/english/imperial_campaign_regions_and_settlement_names.txt
+
+06:54:38.757 [system.rpt] [info] loading world map file 'data/world/maps/base/map.rwm'...
+
+06:54:38.762 [system.rpt] [info] finished
+
+06:54:38.762 [system.rpt] [info] 
+New Character - Faction(carthage) general(Captain Hiempsal)
+06:54:38.762 [system.rpt] [info] 
+attaching army(d8fc1180:carthage) to region(105)
+06:54:38.763 [system.rpt] [info] 
+New Character - Faction(romans_scipii) general(Captain Manius)
+06:54:38.763 [system.rpt] [info] 
+attaching army(d8fc0f00:romans_scipii) to region(105)
+06:54:38.763 [system.rpt] [info] ***** Battle Setup Phase Started *****
+
+06:54:38.763 [system.rpt] [info] 
+battle phase is BP_NONE
+06:54:38.763 [battlefield] [warning] env resolved: 'desert_summer_12' -> 'desert_summer_18' t=0.022075335 (clock 12.132452h, lighting phase 12.132452h fixed, keyframes 12h/18h) | exposure 1 bloom 1.434871/0.36099342 envmap 0.69121194 | hemi sky (0.58566034, 0.67053056, 0.98499906) gnd (0.19117713, 0.16750042, 0.1375377)
+06:54:38.763 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.763 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:54:38.763 [system.rpt] [info] 
+ARMY::battle_general_create()
+06:54:38.763 [system.rpt] [info] 
+UNIT::general_add() (army(d8fc1180), unit(d98a2000))
+06:54:38.763 [system.rpt] [info] 
+battle general created(d158ea60 - army(d8fc1180), unit(d98a2000))
+06:54:38.763 [system.rpt] [info] adding main army(d8fc1180:carthage:0 alnce0) to battle
+06:54:38.763 [system.rpt] [info] 
+Initialising army data for battle: 000002bbd8fc1180, carthage
+
+06:54:38.763 [system.rpt] [info] 
+ARMY::battle_general_create()
+06:54:38.763 [system.rpt] [info] 
+UNIT::general_add() (army(d8fc0f00), unit(d98a9000))
+06:54:38.763 [system.rpt] [info] 
+battle general created(d158c120 - army(d8fc0f00), unit(d98a9000))
+06:54:38.763 [system.rpt] [info] adding main army(d8fc0f00:romans_scipii:1 alnce1) to battle
+06:54:38.763 [system.rpt] [info] 
+Initialising army data for battle: 000002bbd8fc0f00, romans_scipii
+
+06:54:38.768 [system.rpt] [info] closing FMV
+
+06:54:38.768 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:54:38.772 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:54:38.773 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:54:38.773 [system.rpt] [info] destroying FMV
+
+06:54:38.773 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:54:38.773 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:54:38.773 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:54:38.776 [system.rpt] [info] UI Texture Handler Closed
+
+06:54:38.776 [system.rpt] [info] closing FMV
+
+06:54:38.776 [system.rpt] [info] closing FMV
+
+06:54:38.776 [system.rpt] [info] closing FMV
+
+06:54:38.777 [system.rpt] [info] 
+*** Event handler close complete, available texture mem is 7628900660. ***
+
+06:54:38.777 [system.rpt] [info] 
+
+06:54:38.777 [system.rpt] [info] Loading string table: data/text/english/quotes.txt
+
+06:54:38.779 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:54:38.844 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=56x29 (logical=44x29, ratio=1.27x1.00), phys_ascent=22, physLineSpacing=24 (logical=25), physAdv['W']=26 (logical=21, expected=26.2)
+06:54:38.845 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:38.874 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=40x22 (logical=33x24, ratio=1.21x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=19 (logical=15, expected=18.8)
+06:54:38.874 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:38.904 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=30x22 (logical=33x24, ratio=0.91x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=14 (logical=15, expected=14.1)
+06:54:38.905 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:38.934 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=36x21 (logical=29x21, ratio=1.24x1.00), phys_ascent=16, physLineSpacing=15 (logical=16), physAdv['W']=17 (logical=13, expected=16.2)
+06:54:38.935 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:38.947 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=34x22 (logical=27x24, ratio=1.26x0.92), phys_ascent=17, physLineSpacing=21 (logical=22), physAdv['W']=23 (logical=18, expected=22.5)
+06:54:38.948 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:38.960 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=27x17 (logical=21x18, ratio=1.29x0.94), phys_ascent=13, physLineSpacing=16 (logical=17), physAdv['W']=18 (logical=14, expected=17.5)
+06:54:38.961 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:38.973 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=19x14 (logical=16x14, ratio=1.19x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=13 (logical=10, expected=12.5)
+06:54:38.974 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:38.974 [system.rpt] [info] 
+Texture Load Succeeded: pass 0 , texture memload 589824.
+
+06:54:38.974 [system.rpt] [info] Texture mem load (in kb): (unresizeable)      590, TRP_SPRITES          0, TRP_UNIT_MODELS        0.
+
+06:54:38.974 [system.rpt] [info] Texture mem load (in kb): TRP_LANDSCAPE         0, TRP_BUILDINGS        0, TRP_CLOUDS             0.
+
+06:54:38.974 [system.rpt] [info] Texture mem load (in kb): TRP_SHADOWS           0.
+
+06:54:38.974 [system.rpt] [info] 
+
+06:54:38.974 [system.rpt] [info] 
+*** Event handler open complete, available texture mem is 7660415284. ***
+
+06:54:38.974 [system.rpt] [info] 
+
+06:54:39.167 [system.rpt] [info] 
+*** Event handler close complete, available texture mem is 7646800180. ***
+
+06:54:39.167 [system.rpt] [info] 
+
+06:54:40.158 [battlefield] [warning] MULTI_RES_CHANNEL coarse->fine merge refused: sub-channel 0 (res 10) -> finer sub-channel 1 (res 12). Use lockReadWriteSeedFiner if a finer pass really does follow. [void __cdecl BATTLEFIELD::MULTI_RES_CHANNEL<struct BATTLEFIELD::TOPOGRAPHY::NORMAL>::merge_sub_channels(int,int,int,bool)]
+06:54:40.190 [system.rpt] [info] 0: Verifying (7, 20): 
+06:54:40.190 [system.rpt] [info] data/models_landscape/boulders02_underlay.cas
+
+06:54:40.230 [system.rpt] [info] 1: Verifying (26, 12): 
+06:54:40.230 [system.rpt] [info] data/models_landscape/earth3_underlay.cas
+
+06:54:40.238 [system.rpt] [info] 2: Verifying (7, 7): 
+06:54:40.238 [system.rpt] [info] data/models_landscape/earth5_underlay.cas
+
+06:54:40.248 [system.rpt] [info] 3: Verifying (21, 27): 
+06:54:40.248 [system.rpt] [info] data/settlement_plans/underlays/underlay_clump_of_palm_trees_A.cas
+
+06:54:40.457 [system.rpt] [info] bbpo_pool: 480 items with 33 spares
+
+06:54:40.484 [system.rpt] [info] terrain analysis : time_taken 0.000014
+
+06:54:40.484 [system.rpt] [info] ***** Battle Delay Phase Started *****
+
+06:54:40.485 [system.rpt] [info] v7 XML: loaded data/ui/battle3.sd.xml - 3 pages, 108 sprites
+
+06:54:40.488 [system.rpt] [info] v7 XML: loaded data/ui/shared2.sd.xml - 2 pages, 264 sprites
+
+06:54:40.490 [system.rpt] [info] v7 XML: loaded data/ui/shared_editor.sd.xml - 1 pages, 36 sprites
+
+06:54:40.491 [system.rpt] [info] v7 XML: loaded data/ui/radar.sd.xml - 1 pages, 2 sprites
+
+06:54:40.491 [system.rpt] [info] SOUND(Miles) available providers:
+
+06:54:40.491 [system.rpt] [info]     provider: 'Miles Built-in 3D'
+
+06:54:40.492 [system.rpt] [info] SOUND(Miles): initialised provider 'Miles Built-in 3D' 72 3D channels 8 2D channels
+
+06:54:40.504 [system.rpt] [info] Loading string table: data/text/english/prebattle_speeches_subtitles.txt
+
+06:54:40.506 [system.rpt] [info] Loading string table: data/text/english/battle_event_subtitles.txt
+
+06:54:40.507 [system.rpt] [info] Loading string table: data/text/english/historic_battles_subtitles.txt
+
+06:54:40.509 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:54:40.511 [system.rpt] [info] (start display open)                vid mem 7657101620, base     327680 -- 
+06:54:40.511 [ca.gfx] [info] DISPLAY_MANAGER_BUFFER::open
+06:54:40.541 [system.rpt] [info] shared_vb :: vid mem 7656446260, expected    2621400
+06:54:40.541 [system.rpt] [info] shared_vb :: vid mem 7656446260, expected      13920
+06:54:40.541 [system.rpt] [info] shared_ib :: vid mem 7656446260, expected     131070
+
+06:54:40.543 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.550 [system.rpt] [info] shared_vb :: vid mem 7651399988, expected      10816
+06:54:40.554 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.562 [system.rpt] [info] shared_vb :: vid mem 7649007924, expected       8416
+06:54:40.567 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.574 [system.rpt] [info] shared_vb :: vid mem 7651465524, expected       6176
+06:54:40.574 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.581 [system.rpt] [info] shared_vb :: vid mem 7649073460, expected       3968
+06:54:40.582 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.584 [system.rpt] [info] shared_vb :: vid mem 7649073460, expected      14048
+06:54:40.585 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.585 [system.rpt] [info] shared_vb :: vid mem 7646583092, expected      10976
+06:54:40.589 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.590 [system.rpt] [info] shared_vb :: vid mem 7646615860, expected       8544
+06:54:40.591 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.591 [system.rpt] [info] shared_vb :: vid mem 7643920692, expected       5824
+06:54:40.596 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.596 [system.rpt] [info] shared_vb :: vid mem 7643920692, expected       4064
+06:54:40.597 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.617 [system.rpt] [info] shared_vb :: vid mem 7648938292, expected      14048
+06:54:40.617 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.618 [system.rpt] [info] shared_vb :: vid mem 7646578996, expected      10976
+06:54:40.618 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.619 [system.rpt] [info] shared_vb :: vid mem 7644219700, expected       8544
+06:54:40.619 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.620 [system.rpt] [info] shared_vb :: vid mem 7641860404, expected       5824
+06:54:40.625 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.626 [system.rpt] [info] shared_vb :: vid mem 7644219700, expected       4064
+06:54:40.626 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.639 [system.rpt] [info] shared_vb :: vid mem 7646578996, expected      14048
+06:54:40.639 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.640 [system.rpt] [info] shared_vb :: vid mem 7644219700, expected      10976
+06:54:40.640 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.641 [system.rpt] [info] shared_vb :: vid mem 7641860404, expected       8544
+06:54:40.641 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.642 [system.rpt] [info] shared_vb :: vid mem 7644219700, expected       5824
+06:54:40.642 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.643 [system.rpt] [info] shared_vb :: vid mem 7641860404, expected       4064
+06:54:40.643 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.672 [system.rpt] [info] shared_vb :: vid mem 7653624116, expected    2883540
+06:54:40.672 [system.rpt] [info] shared_vb :: vid mem 7653624116, expected      14304
+06:54:40.681 [system.rpt] [info] shared_vb :: vid mem 7648315700, expected      12352
+06:54:40.688 [system.rpt] [info] shared_vb :: vid mem 7645694260, expected       8544
+06:54:40.688 [system.rpt] [info] shared_ib :: vid mem 7645694260, expected     131070
+
+06:54:40.698 [system.rpt] [info] shared_vb :: vid mem 7648053556, expected       6240
+06:54:40.707 [system.rpt] [info] shared_vb :: vid mem 7645432116, expected      12736
+06:54:40.708 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.715 [system.rpt] [info] shared_vb :: vid mem 7648315700, expected       9504
+06:54:40.716 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.731 [system.rpt] [info] shared_vb :: vid mem 7650674996, expected       7296
+06:54:40.731 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.738 [system.rpt] [info] shared_vb :: vid mem 7648315700, expected       5568
+06:54:40.739 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.740 [system.rpt] [info] shared_vb :: vid mem 7645956404, expected      14624
+06:54:40.740 [system.rpt] [info] shared_vb :: vid mem 7643334964, expected      12672
+06:54:40.742 [system.rpt] [info] shared_vb :: vid mem 7640713524, expected       8544
+06:54:40.743 [system.rpt] [info] shared_vb :: vid mem 7638092084, expected       6304
+06:54:40.748 [system.rpt] [info] shared_vb :: vid mem 7635421492, expected      12416
+06:54:40.754 [system.rpt] [info] shared_vb :: vid mem 7637518644, expected       9088
+06:54:40.756 [system.rpt] [info] shared_vb :: vid mem 7634897204, expected       7104
+06:54:40.763 [system.rpt] [info] shared_vb :: vid mem 7637518644, expected       4960
+06:54:40.763 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.776 [system.rpt] [info] shared_vb :: vid mem 7640402228, expected      15744
+06:54:40.777 [system.rpt] [info] shared_vb :: vid mem 7637780788, expected      13408
+06:54:40.779 [system.rpt] [info] shared_vb :: vid mem 7635159348, expected      11456
+06:54:40.780 [system.rpt] [info] shared_vb :: vid mem 7632537908, expected       8000
+06:54:40.787 [system.rpt] [info] shared_vb :: vid mem 7635159348, expected       6752
+06:54:40.787 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.797 [system.rpt] [info] shared_vb :: vid mem 7637780788, expected      13696
+06:54:40.808 [system.rpt] [info] shared_vb :: vid mem 7640402228, expected      10464
+06:54:40.818 [system.rpt] [info] shared_vb :: vid mem 7643023668, expected       7616
+06:54:40.829 [system.rpt] [info] shared_vb :: vid mem 7645382964, expected       5440
+06:54:40.847 [system.rpt] [info] shared_vb :: vid mem 7648266548, expected      11584
+06:54:40.848 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.856 [system.rpt] [info] shared_vb :: vid mem 7645907252, expected       8352
+06:54:40.856 [system.rpt] [info] shared_ib :: vid mem 7645907252, expected     131070
+
+06:54:40.856 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.865 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected       6144
+06:54:40.866 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.875 [system.rpt] [info] shared_vb :: vid mem 7650363700, expected       4416
+06:54:40.875 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.884 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected      11584
+06:54:40.885 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.886 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       8352
+06:54:40.886 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.886 [system.rpt] [info] shared_vb :: vid mem 7643285812, expected       6144
+06:54:40.887 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.888 [system.rpt] [info] shared_vb :: vid mem 7640926516, expected       4416
+06:54:40.888 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.906 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected      13792
+06:54:40.907 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.915 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected      10592
+06:54:40.915 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.923 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected       6944
+06:54:40.924 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.932 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       4256
+06:54:40.932 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.960 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected      12448
+06:54:40.961 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.969 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       9248
+06:54:40.970 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.977 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected       7328
+06:54:40.978 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:40.985 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       5440
+06:54:40.986 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.000 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected      13024
+06:54:41.009 [system.rpt] [info] shared_vb :: vid mem 7645382964, expected       9792
+06:54:41.016 [system.rpt] [info] shared_vb :: vid mem 7647742260, expected       7328
+06:54:41.025 [system.rpt] [info] shared_vb :: vid mem 7645120820, expected       5152
+06:54:41.025 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.042 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected      12160
+06:54:41.043 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.051 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       8928
+06:54:41.051 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.058 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected       6656
+06:54:41.059 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.066 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       4160
+06:54:41.067 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.081 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected      11392
+06:54:41.082 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.089 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       8192
+06:54:41.090 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.098 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected       6272
+06:54:41.098 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.105 [system.rpt] [info] shared_vb :: vid mem 7645645108, expected       4768
+06:54:41.106 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.121 [system.rpt] [info] shared_vb :: vid mem 7648004404, expected      14720
+06:54:41.121 [system.rpt] [info] shared_ib :: vid mem 7648004404, expected     131070
+
+06:54:41.122 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.132 [system.rpt] [info] shared_vb :: vid mem 7650101556, expected       9088
+06:54:41.132 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.140 [system.rpt] [info] shared_vb :: vid mem 7647742260, expected       6464
+06:54:41.141 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.150 [system.rpt] [info] shared_vb :: vid mem 7645382964, expected       4192
+06:54:41.150 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.166 [system.rpt] [info] shared_vb :: vid mem 7647742260, expected      11488
+06:54:41.166 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.174 [system.rpt] [info] shared_vb :: vid mem 7645382964, expected       8160
+06:54:41.175 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.182 [system.rpt] [info] shared_vb :: vid mem 7647742260, expected       6240
+06:54:41.183 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.190 [system.rpt] [info] shared_vb :: vid mem 7645382964, expected       4288
+06:54:41.190 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.200 [system.rpt] [info] shared_vb :: vid mem 7647742260, expected      13952
+06:54:41.201 [system.rpt] [info] shared_vb :: vid mem 7645120820, expected      10624
+06:54:41.202 [system.rpt] [info] shared_vb :: vid mem 7642499380, expected       7680
+06:54:41.203 [system.rpt] [info] shared_vb :: vid mem 7639877940, expected       5472
+06:54:41.204 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.214 [system.rpt] [info] shared_vb :: vid mem 7642499380, expected      13952
+06:54:41.216 [system.rpt] [info] shared_vb :: vid mem 7639877940, expected      10624
+06:54:41.217 [system.rpt] [info] shared_vb :: vid mem 7637256500, expected       7680
+06:54:41.218 [system.rpt] [info] shared_vb :: vid mem 7634635060, expected       5472
+06:54:41.219 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.231 [system.rpt] [info] shared_vb :: vid mem 7642499380, expected      13568
+06:54:41.232 [system.rpt] [info] shared_vb :: vid mem 7639877940, expected       9408
+06:54:41.233 [system.rpt] [info] shared_vb :: vid mem 7637256500, expected       7392
+06:54:41.234 [system.rpt] [info] shared_vb :: vid mem 7634635060, expected       5280
+06:54:41.235 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.246 [system.rpt] [info] shared_vb :: vid mem 7637518644, expected      13696
+06:54:41.254 [system.rpt] [info] shared_vb :: vid mem 7639877940, expected      10368
+06:54:41.255 [system.rpt] [info] shared_vb :: vid mem 7637256500, expected       7680
+06:54:41.257 [system.rpt] [info] shared_vb :: vid mem 7639877940, expected       5472
+06:54:41.257 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.258 [system.rpt] [info] shared_vb :: vid mem 7637518644, expected      13472
+06:54:41.259 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.260 [system.rpt] [info] shared_vb :: vid mem 7635159348, expected       9952
+06:54:41.260 [system.rpt] [info] shared_ib :: vid mem 7635159348, expected     131070
+
+06:54:41.260 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.261 [system.rpt] [info] shared_vb :: vid mem 7632537908, expected       7232
+06:54:41.262 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.263 [system.rpt] [info] shared_vb :: vid mem 7630145844, expected       4512
+06:54:41.263 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.285 [system.rpt] [info] shared_vb :: vid mem 7642728756, expected      11264
+06:54:41.286 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.294 [system.rpt] [info] shared_vb :: vid mem 7645088052, expected       8608
+06:54:41.294 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.303 [system.rpt] [info] shared_vb :: vid mem 7647447348, expected       7008
+06:54:41.304 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.311 [system.rpt] [info] shared_vb :: vid mem 7645088052, expected       5440
+06:54:41.311 [system.rpt] [info] Flexi model has material, but no texture.
+06:54:41.320 [system.rpt] [info] shared_vb :: vid mem 7647447348, expected      13696
+06:54:41.321 [system.rpt] [info] shared_vb :: vid mem 7644825908, expected      10464
+06:54:41.321 [system.rpt] [info] shared_vb :: vid mem 7642204468, expected       7616
+06:54:41.322 [system.rpt] [info] shared_vb :: vid mem 7639583028, expected       5440
+06:54:41.332 [system.rpt] [info] (after model_db shared buffers)     vid mem 7642204468, base     409600 -- 
+06:54:41.332 [system.rpt] [info] (after unit model and anim load)    vid mem 7642204468, base     409600 -- 
+06:54:41.352 [battlefield] [warning] ground probe: battle climate 1 ('sandy_desert'), season summer, fallback climate 1
+06:54:41.367 [battlefield] [warning] ground probe [near fine]: extents 1025, centre climate 1 quality 3+69 hardness 0+138
+06:54:41.367 [battlefield] [warning] ground probe [near fine]:   rock 1 (9.5181436e-05%)
+06:54:41.367 [battlefield] [warning] ground probe [near fine]:   gravel 7885 (0.7505056%)
+06:54:41.367 [battlefield] [warning] ground probe [near fine]:   sand_caked 697330 (66.37287%)
+06:54:41.367 [battlefield] [warning] ground probe [near fine]:   sand 345409 (32.876526%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]: extents 1025, centre climate 1 quality 3+69 hardness 0+138
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   rock 29458 (2.803855%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   gravel 56174 (5.346722%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   sand_caked 363037 (34.554386%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   sand 498524 (47.450233%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   sand_blown 5055 (0.48114216%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   mud 18 (0.0017132659%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   grass_dry 14674 (1.3966924%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   grass_short 63003 (5.996716%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   shrub_dense 20515 (1.9526472%)
+06:54:41.378 [battlefield] [warning] ground probe [far  whole-map]:   forest_dense 167 (0.0158953%)
+06:54:41.422 [system.rpt] [info] UNDERLAY display_open: 207 verts, 900 indices
+
+06:54:41.423 [system.rpt] [info] UNDERLAY display_open: 406 verts, 2400 indices
+
+06:54:41.426 [system.rpt] [info] UNDERLAY display_open: 351 verts, 2073 indices
+
+06:54:41.428 [system.rpt] [info] UNDERLAY display_open: 4 verts, 6 indices
+
+06:54:41.567 [vegetation.resident] [info] Resident veg sprites: 0 plants, 0 verts (0 KB), 6400 sample nodes
+06:54:41.567 [vegetation.resident] [info] Veg model chunks: 0 (0 KB of scan)
+06:54:41.569 [system.rpt] [info] processing extents (0,108)-(52,160)
+
+06:54:41.569 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.583 [system.rpt] [info] processing extents (52,108)-(108,160)
+
+06:54:41.583 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.583 [system.rpt] [info] processing extents (108,108)-(160,160)
+
+06:54:41.583 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.583 [system.rpt] [info] processing extents (108,52)-(160,108)
+
+06:54:41.583 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.583 [system.rpt] [info] processing extents (108,0)-(160,52)
+
+06:54:41.583 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.583 [system.rpt] [info] processing extents (52,0)-(108,52)
+
+06:54:41.583 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.583 [system.rpt] [info] processing extents (0,0)-(52,52)
+
+06:54:41.583 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.583 [system.rpt] [info] processing extents (0,52)-(52,108)
+
+06:54:41.583 [system.rpt] [info] Allocating 0 verts, 0 indices
+
+06:54:41.656 [system.rpt] [info] (after skydome and terrain)         vid mem 7645059380, base     753013 -- 
+06:54:41.656 [system.rpt] [info] shared_vb :: vid mem 7645059380, expected    2097120
+06:54:41.681 [system.rpt] [info] (after misc)                        vid mem 7641745716, base    1496017 -- 
+06:54:41.703 [system.rpt] [info] (after building instantiation)      vid mem 7638886708, base    1496017 -- 
+06:54:41.718 [system.rpt] [info] shared_vb :: vid mem 7626271028, expected       4576
+06:54:41.720 [system.rpt] [info] shared_vb :: vid mem 7625746740, expected       4576
+06:54:41.721 [system.rpt] [info] shared_vb :: vid mem 7621028148, expected       4576
+06:54:41.737 [system.rpt] [info] shared_vb :: vid mem 7624698164, expected       4576
+06:54:41.749 [system.rpt] [info] shared_vb :: vid mem 7624698164, expected       4576
+06:54:41.751 [system.rpt] [info] shared_vb :: vid mem 7619979572, expected       4576
+06:54:41.771 [system.rpt] [info] shared_vb :: vid mem 7624517940, expected    2097120
+06:54:41.774 [system.rpt] [info] shared_vb :: vid mem 7627073844, expected    2097120
+06:54:41.785 [system.rpt] [info] (after vegetatiom and projectile)   vid mem 7610112308, base    2269179 -- 
+06:54:41.785 [cas] [warning] out of sync in: data/models/lens_flare.cas remaining bytes: -315 pos:349 size:37008
+06:54:41.785 [cas] [warning] out of sync in: data/models/lens_flare.cas remaining bytes: -36530 pos:36879 size:37008
+06:54:41.785 [cas] [warning] out of sync in: data/models/lens_flare.cas remaining bytes: -12 pos:36891 size:37008
+06:54:41.785 [cas] [warning] out of sync in: data/models/lens_flare.cas remaining bytes: -12 pos:36903 size:37008
+06:54:41.785 [cas] [warning] out of sync in: data/models/lens_flare.cas remaining bytes: -12 pos:36915 size:37008
+06:54:41.785 [cas] [warning] out of sync in: data/models/lens_flare.cas remaining bytes: -93 pos:37008 size:37008
+06:54:41.852 [core.gfx] [info] Battle shadows applied: off
+06:54:41.869 [system.rpt] [info] Loading data/descr_underwater.txt
+
+06:54:41.869 [system.rpt] [info] Loading data/descr_water_ex.txt
+
+06:54:41.870 [system.rpt] [info] Loading data/descr_water_effects_ex.txt
+
+06:54:41.870 [system.rpt] [info] (after all display items)           vid mem 7581108532, base    3343642 -- 
+06:54:42.139 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=56x29 (logical=44x29, ratio=1.27x1.00), phys_ascent=22, physLineSpacing=24 (logical=25), physAdv['W']=26 (logical=21, expected=26.2)
+06:54:42.140 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:42.169 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=40x22 (logical=33x24, ratio=1.21x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=19 (logical=15, expected=18.8)
+06:54:42.170 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:42.200 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=30x22 (logical=33x24, ratio=0.91x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=14 (logical=15, expected=14.1)
+06:54:42.200 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:42.233 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=36x21 (logical=29x21, ratio=1.24x1.00), phys_ascent=16, physLineSpacing=15 (logical=16), physAdv['W']=17 (logical=13, expected=16.2)
+06:54:42.234 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:54:42.247 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=34x22 (logical=27x24, ratio=1.26x0.92), phys_ascent=17, physLineSpacing=21 (logical=22), physAdv['W']=23 (logical=18, expected=22.5)
+06:54:42.248 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:42.261 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=27x17 (logical=21x18, ratio=1.29x0.94), phys_ascent=13, physLineSpacing=16 (logical=17), physAdv['W']=18 (logical=14, expected=17.5)
+06:54:42.261 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:42.274 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=19x14 (logical=16x14, ratio=1.19x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=13 (logical=10, expected=12.5)
+06:54:42.274 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:54:42.275 [core.gfx] [info] FrameStats: 2 draws, 4 prims, 2 state chg, 65 cache hits, 0 RT sw | 129.0057701788224 fps, PCIe 337.3485831366668 MB/s | PCIe/frame 2.614988327026367 MB = vtx 0.000244140625 + idx 0 + const 0.0158843994140625 + tex 0 + vbuf 2.5988597869873047 + texel 0 | VRAM geom 0.00026702880859375 MB (lie?) | biggest dyn draw 0.0001220703125 MB (stride 32, 4 verts), 2 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psLights=0.2KB(1) psScene=0.2KB(1) psDraw=0.1KB(1) psUi2D=0.0KB(1) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=0.3KB(1) vpBatch=0.3KB(1) vpDraw=0.4KB(1) | dyn by stride: 32=0.0MB(2) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0 ms, 0 lights, 0 idx | delta vs last: draws -17, prims -270
+06:54:43.414 [system.rpt] [info] 
+Texture Load Succeeded: pass 0 , texture memload 143627916.
+
+06:54:43.414 [system.rpt] [info] Texture mem load (in kb): (unresizeable)    16467, TRP_SPRITES       5554, TRP_UNIT_MODELS     3359.
+
+06:54:43.414 [system.rpt] [info] Texture mem load (in kb): TRP_LANDSCAPE     94721, TRP_BUILDINGS      458, TRP_CLOUDS          6291.
+
+06:54:43.414 [system.rpt] [info] Texture mem load (in kb): TRP_SHADOWS       16777.
+
+06:54:43.511 [battlefield] [warning] ground albedo (diagnostic): map mean 0.2937 linear over 1048576 texels; norm is the fixed 1.000
+06:54:43.562 [battlefield] [warning] lightmap bake: res 10  (N.L GEOMETRY ONLY — sun colour is live in the PS)  dir -0.000 0.765 -0.644  (sun 49.9 deg above horizon, clock 12.13h day 90)
+06:54:43.578 [battlefield] [warning] lightmap water tint: res 10  tinted 0/1048576 (0.0%)  waterH 0.00..0.00 (span 0.000)  groundH -59.86..636.61
+06:54:43.595 [battlefield] [warning] lightmap bake: res 12  (N.L GEOMETRY ONLY — sun colour is live in the PS)  dir -0.000 0.765 -0.644  (sun 49.9 deg above horizon, clock 12.13h day 90)
+06:54:43.607 [battlefield] [warning] lightmap water tint: res 12  tinted 537694/1048576 (51.3%)  waterH 0.00..0.00 (span 0.000)  groundH -53.14..235.42
+06:54:45.631 [battlefield] [warning] lightmap bake: res 12  (N.L GEOMETRY ONLY — sun colour is live in the PS)  dir -0.000 0.765 -0.644  (sun 49.9 deg above horizon, clock 12.13h day 90)
+06:54:45.661 [battlefield] [warning] lightmap water tint: res 12  tinted 537694/1048576 (51.3%)  waterH 0.00..0.00 (span 0.000)  groundH -53.14..235.42
+06:54:49.045 [system.rpt] [info] 
+
+06:54:49.047 [core.gfx] [info] FrameStats: 2 draws, 4 prims, 2 state chg, 65 cache hits, 2 RT sw | 0.8859960657935363 fps, PCIe 0.287702671450077 MB/s | PCIe/frame 0.3247222900390625 MB = vtx 0.000244140625 + idx 0 + const 0.0158843994140625 + tex 0.30859375 + vbuf 0 + texel 0 | VRAM geom 0.00026702880859375 MB (lie?) | biggest dyn draw 0.0001220703125 MB (stride 32, 4 verts), 2 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psLights=0.2KB(1) psScene=0.2KB(1) psDraw=0.1KB(1) psUi2D=0.0KB(1) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=0.3KB(1) vpBatch=0.3KB(1) vpDraw=0.4KB(1) | dyn by stride: 32=0.0MB(2) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0 ms, 0 lights, 0 idx | delta vs last: draws 0, prims 0
+06:54:49.056 [system.rpt] [info] Capture front buffer copy time 9
+
+06:54:49.056 [system.rpt] [info] (end of display_open)               vid mem 7330838836, base  143627916 -- 
+06:54:49.091 [system.rpt] [info] MUSIC: init_events bank=000002bbd96b1080 culture=-1
+
+06:54:49.091 [system.rpt] [info] MUSIC: state MUSIC_BATTLE_CUSTOM has NO event for culture 2
+
+06:54:49.091 [system.rpt] [info] MUSIC: state MUSIC_STRATMAP_WINTER has NO event for culture 2
+
+06:54:49.091 [system.rpt] [info] MUSIC: state MUSIC_FRONTEND has NO event for culture 2
+
+06:54:49.091 [system.rpt] [info] MUSIC: state MUSIC_CITY has NO event for culture 2
+
+06:54:49.091 [system.rpt] [info] MUSIC: state MUSIC_CREDITS1 has NO event for culture 2
+
+06:54:49.091 [system.rpt] [info] MUSIC: state MUSIC_CREDITS2 has NO event for culture 2
+
+06:54:49.092 [system.rpt] [info] BATTLE::get_prebattle_speech_parameters
+
+06:54:49.092 [system.rpt] [info] 	rand seed -1661816986
+
+06:54:49.092 [system.rpt] [info] 	Result:
+
+06:54:49.092 [system.rpt] [info] 		is ambushed 0
+
+06:54:49.092 [system.rpt] [info] 		speech type 3
+
+06:54:49.092 [system.rpt] [info] 		faction		carthage
+
+06:54:49.092 [system.rpt] [info] 		traits		
+06:54:49.092 [system.rpt] [info] 
+
+06:54:49.092 [system.rpt] [info] 		faction_aiding_you		(null)
+
+06:54:49.092 [system.rpt] [info] 		aiding_faction			(null)
+
+06:54:49.092 [system.rpt] [info] 		enemy_faction			romans_scipii
+
+06:54:49.092 [system.rpt] [info] 		relationship_to_enemy	Unknown
+
+06:54:49.092 [system.rpt] [info] 		enemy_allies_faction	(null)
+
+06:54:49.092 [system.rpt] [info] 		relationship_to_enemy_allies Unknown
+
+06:54:49.092 [system.rpt] [info] 		strategic_situation		Unknown
+
+06:54:49.092 [system.rpt] [info] 		battle_type				FIELD_ATTACK
+
+06:54:49.092 [system.rpt] [info] 		odds_numbers			EVEN
+
+06:54:49.092 [system.rpt] [info] 		odds_strengths			EVEN_NUMBERS_AND_WE_ARE_STRONGER
+
+06:54:49.092 [system.rpt] [info] 		condition_terrain		Unknown
+
+06:54:49.092 [system.rpt] [info] 		condition_troops		WE_ELEPHANTS_1
+
+06:54:49.092 [system.rpt] [info] 		condition_record		Unknown
+
+06:54:49.092 [system.rpt] [info] 		m_omens					BAD
+
+06:54:49.092 [system.rpt] [info] 		reinforcements			Unknown
+
+06:54:49.092 [system.rpt] [info] battle_delay_scroll scroll opened
+
+06:54:49.092 [system.rpt] [info] SOUND(music): streaming 'data/sounds/Voice/Human/Generic/background_cheering.mp3'
+
+06:54:49.094 [system.rpt] [info] Underwater: climate 'sandy_desert', season 'summer', ground_type 'fertile_medium', weather 'calm'
+
+06:54:49.111 [system.rpt] [info] Capture section render time 17
+
+06:54:49.111 [system.rpt] [info] Capture section transfer time 0
+
+06:54:49.115 [system.rpt] [info] MUSIC: Changing state to MUSIC_BATTLE_TENSION
+
+06:54:49.115 [system.rpt] [info] MUSIC: play_sound for state MUSIC_BATTLE_TENSION => track valid=1
+
+06:54:49.115 [system.rpt] [info] 
+*** Event handler open complete, available texture mem is 7314368820. ***
+
+06:54:49.115 [system.rpt] [info] 
+
+06:54:49.120 [system.rpt] [info] battle_delay_scroll scroll closed
+
+06:54:49.120 [system.rpt] [info] battle_delay_scroll scroll opened
+
+06:54:49.121 [system.rpt] [info] SOUND(music): streaming 'data/sounds/music/Tension3-Death_Approaches.mp3'
+
+06:54:49.183 [vegetation.grass.pool] [info] GroundCover slab tier 0: slotVerts 4, slots 1, 0MB (map ranges 0)
+06:54:49.183 [vegetation.grass.pool] [info] GroundCover slab tier 1: slotVerts 4, slots 1, 0MB (map ranges 0)
+06:54:50.434 [system.rpt] [info] ***** Battle Deployment Phase 0 Started *****
+
+06:54:50.516 [system.rpt] [info] battle_delay_scroll scroll opened
+
+06:54:50.517 [system.rpt] [info] battle_delay_scroll scroll closed
+
+06:54:50.731 [ui.gui] [info] PicMgr: uisprite:1:186 -> 'data/ui/roman/interface/sharedpage_01.tga' rect (205,363)-(217,376) on a 512x512 sheet, drawn 12x13
+06:54:50.850 [ui.gui] [info] reqCharGenChanged
+06:54:50.851 [ui.gui] [info] font 0x89917410 requires 7 chars
+06:54:50.852 [ui.gui] [info] dynFontAtlas[0] 1024x1024, 0% used
+06:54:54.048 [core.gfx] [info] FrameStats: 699 draws, 511651 prims, 104 state chg, 7259 cache hits, 6 RT sw | 63.98447224827479 fps, PCIe 18245.957324982624 MB/s | PCIe/frame 285.16226959228516 MB = vtx 284.36753845214844 + idx 0.00373077392578125 + const 0.7723236083984375 + tex 0 + vbuf 0 + texel 0.0186767578125 | VRAM geom 296.7790412902832 MB (lie?) | biggest dyn draw 4 MB (stride 16, 262144 verts), 207 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psDargGui=7.2KB(58) vsDargGui=6.3KB(58) psBattleSprite=1.5KB(19) battleSprite=0.4KB(9) psRigid=2.4KB(31) rigidLights=0.8KB(1) rigid=6.6KB(30) vpBattlefieldWater=0.2KB(1) psBattlefieldRtw=1.9KB(3) psLights=0.2KB(1) psScene=3.0KB(13) psDraw=1.0KB(9) psUi2D=0.3KB(11) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=1.4KB(5) vpBatch=0.9KB(3) vpDraw=24.4KB(65) psOffmapModel=0.0KB(1) offmapModel=0.2KB(1) vpFleximeshInstanced=1.4KB(8) ps | dyn by stride: 16=284.0MB(71) 32=0.2MB(112) 36=0.1MB(2) 56=0.1MB(27) 24=0.0MB(22) 64=0.0MB(8) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0.0006997689403689056 ms, 0 lights, 0 idx | delta vs last: draws 697, prims 511647
+06:54:56.307 [system.rpt] [info] ***** Battle Deployment Phase 1 Started *****
+
+06:54:56.307 [system.rpt] [info] ***** Battle Conflict Phase Started *****
+
+06:54:59.056 [core.gfx] [info] FrameStats: 471 draws, 458519 prims, 97 state chg, 7326 cache hits, 6 RT sw | 92.0534931834588 fps, PCIe 26256.656253644942 MB/s | PCIe/frame 285.2325897216797 MB = vtx 284.9924850463867 + idx 0.00373077392578125 + const 0.2341766357421875 + tex 0 + vbuf 0 + texel 0.002197265625 | VRAM geom 295.74123764038086 MB (lie?) | biggest dyn draw 4 MB (stride 16, 262144 verts), 304 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psDargGui=7.2KB(58) vsDargGui=6.3KB(58) psBattleSprite=3.4KB(43) battleSprite=1.0KB(21) psRigid=8.7KB(111) rigidLights=1.7KB(2) rigid=24.1KB(110) vpBattlefieldWater=0.2KB(1) psBattlefieldRtw=1.9KB(3) psLights=0.2KB(1) psScene=2.6KB(11) psDraw=0.9KB(8) psUi2D=0.3KB(11) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=1.4KB(5) vpBatch=0.9KB(3) vpDraw=58.1KB(155) vpFleximeshInstanced=1.0KB(6) psSilhouette=1.6KB(50) psModelMesh=0.1KB( | dyn by stride: 16=284.0MB(71) 32=0.7MB(220) 56=0.2MB(63) 36=0.1MB(2) 24=0.0MB(11) 64=0.0MB(6) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0.0009004235426596995 ms, 0 lights, 0 idx | delta vs last: draws -228, prims -53132
+06:55:04.061 [core.gfx] [info] FrameStats: 473 draws, 454241 prims, 97 state chg, 7366 cache hits, 6 RT sw | 91.30045511378944 fps, PCIe 26042.125074437103 MB/s | PCIe/frame 285.23543548583984 MB = vtx 285.0124816894531 + idx 0.00373077392578125 + const 0.2181243896484375 + tex 0 + vbuf 0 + texel 0.0010986328125 | VRAM geom 295.6317672729492 MB (lie?) | biggest dyn draw 4 MB (stride 16, 262144 verts), 310 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psDargGui=7.2KB(58) vsDargGui=6.3KB(58) psBattleSprite=3.5KB(45) battleSprite=1.0KB(22) psRigid=9.0KB(115) rigidLights=1.7KB(2) rigid=24.9KB(114) vpBattlefieldWater=0.2KB(1) psBattlefieldRtw=1.9KB(3) psLights=0.2KB(1) psScene=2.3KB(10) psDraw=0.9KB(8) psUi2D=0.3KB(11) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=0.8KB(3) vpBatch=0.9KB(3) vpDraw=60.0KB(160) vpFleximeshInstanced=0.7KB(4) psSilhouette=1.3KB(42) psModelMesh=0.0KB( | dyn by stride: 16=284.0MB(71) 32=0.7MB(226) 56=0.2MB(66) 36=0.1MB(2) 24=0.0MB(11) 64=0.0MB(4) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0.0009998894852823155 ms, 0 lights, 0 idx | delta vs last: draws 2, prims -4278
+06:55:09.065 [core.gfx] [info] FrameStats: 474 draws, 454211 prims, 97 state chg, 7394 cache hits, 6 RT sw | 90.33169839620867 fps, PCIe 25765.714494021235 MB/s | PCIe/frame 285.2344741821289 MB = vtx 285.0111083984375 + idx 0.00373077392578125 + const 0.218536376953125 + tex 0 + vbuf 0 + texel 0.0010986328125 | VRAM geom 295.63022232055664 MB (lie?) | biggest dyn draw 4 MB (stride 16, 262144 verts), 311 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psDargGui=7.2KB(58) vsDargGui=6.3KB(58) psBattleSprite=3.5KB(45) battleSprite=1.0KB(22) psRigid=9.0KB(115) rigidLights=1.7KB(2) rigid=24.9KB(114) vpBattlefieldWater=0.2KB(1) psBattlefieldRtw=1.9KB(3) psLights=0.2KB(1) psScene=2.3KB(10) psDraw=0.9KB(8) psUi2D=0.3KB(11) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=0.8KB(3) vpBatch=0.9KB(3) vpDraw=60.4KB(161) vpFleximeshInstanced=0.7KB(4) psSilhouette=1.3KB(42) psModelMesh=0.1KB( | dyn by stride: 16=284.0MB(71) 32=0.7MB(226) 56=0.2MB(66) 36=0.1MB(2) 24=0.0MB(12) 64=0.0MB(4) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0.0008997460529049568 ms, 0 lights, 0 idx | delta vs last: draws 1, prims -30
+06:55:11.626 [system.rpt] [info] end_game_scroll scroll opened
+
+06:55:12.396 [system.rpt] [info] end_game_scroll scroll closed
+
+06:55:12.396 [system.rpt] [info] confirm_quit_scroll scroll opened
+
+06:55:13.090 [system.rpt] [info] confirm_quit_scroll scroll closed
+
+06:55:13.090 [system.rpt] [info]  ** BATTLE END PHASE ENTERED **
+
+06:55:13.090 [system.rpt] [info] BATTLE::battle_end() setting battle result to none
+
+06:55:13.090 [system.rpt] [info] Setting battle result(BR_NONE)
+
+06:55:13.090 [system.rpt] [info] BATTLE::battle_end() setting battle result to none
+
+06:55:13.090 [system.rpt] [info] Setting battle result(BR_NONE)
+
+06:55:13.090 [system.rpt] [info] ***** Battle Finished Phase Started *****
+
+06:55:13.090 [system.rpt] [info] 
+post battle assessment
+06:55:13.090 [system.rpt] [info] 
+post battle assessment
+06:55:13.090 [system.rpt] [info] 
+ ** BATTLE FINISHED PHASE ENTERED **
+
+06:55:13.090 [system.rpt] [info] MUSIC: Changing state to MUSIC_RESULT_DRAW
+
+06:55:13.090 [system.rpt] [info] MUSIC: play_sound for state MUSIC_RESULT_DRAW => track valid=1
+
+06:55:13.090 [system.rpt] [info] post_battle_scroll scroll opened
+
+06:55:13.090 [system.rpt] [info] SOUND(music): streaming 'data/sounds/music/Lose1-Lost_Souls.mp3'
+
+06:55:13.711 [system.rpt] [info] FONT METRICS: ppem=10
+
+06:55:13.711 [system.rpt] [info]   ls=12 asc=11
+06:55:13.711 [system.rpt] [info]  desc=-3 sw=4
+06:55:13.711 [system.rpt] [info]  bw=16 bh=14
+06:55:13.711 [system.rpt] [info]  cell_asc=11
+
+06:55:13.717 [core.font] [info] Font fallback: filled 128 missing glyphs
+06:55:13.738 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=14x14 (logical=16x14, ratio=0.88x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=9 (logical=10, expected=9.4)
+06:55:13.739 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:55:14.067 [core.gfx] [info] FrameStats: 671 draws, 454597 prims, 95 state chg, 8173 cache hits, 6 RT sw | 90.9634417927435 fps, PCIe 25947.976209594275 MB/s | PCIe/frame 285.25719451904297 MB = vtx 285.03558349609375 + idx 0.00373077392578125 + const 0.2167816162109375 + tex 0 + vbuf 0 + texel 0.0010986328125 | VRAM geom 295.6567726135254 MB (lie?) | biggest dyn draw 4 MB (stride 16, 262144 verts), 509 dyn draws, 0 multi-stream draws | ring 16MB, 0 wraps, 0 MAP FAILS | texel 0 wraps | const by block: psDargGui=7.2KB(58) vsDargGui=6.3KB(58) psBattleSprite=3.5KB(45) battleSprite=1.0KB(22) psRigid=8.9KB(114) rigidLights=0.8KB(1) rigid=24.7KB(113) vpBattlefieldWater=0.2KB(1) psBattlefieldRtw=1.9KB(3) psLights=0.2KB(1) psScene=2.3KB(10) psDraw=0.9KB(8) psUi2D=0.5KB(15) vpUi2D=0.1KB(1) vpVegFrames=8.0KB(1) vpBanners=1.1KB(1) vpShaderData=1.1KB(1) vpStaticLights=1.1KB(1) bones=3.4KB(1) vpScene=0.8KB(3) vpBatch=0.9KB(3) vpDraw=59.6KB(159) vpFleximeshInstanced=0.7KB(4) psSilhouette=1.3KB(42) psModelMesh=0.0KB( | dyn by stride: 16=284.0MB(71) 32=0.7MB(426) 56=0.2MB(66) 36=0.1MB(2) 24=0.0MB(10) 64=0.0MB(4) | inst: 0 runs over 0 of 0 heads (max run 0) reject[twin 0, bones 0] break[surface 0, instable 0, lod 0, proj 0, nonmesh 0] | lightGrid 0.0004997918295118673 ms, 0 lights, 0 idx | delta vs last: draws 197, prims 386
+06:55:14.107 [system.rpt] [info] post_battle_scroll scroll closed
+
+06:55:14.163 [ca.gfx] [info] DISPLAY_MANAGER_BUFFER::close
+06:55:14.168 [system.rpt] [info] 
+ARMY::battle_general_destroy()
+06:55:14.168 [system.rpt] [info] 
+UNIT::general_remove()(d158ea60 - army(d8fc1180), unit(d98a2000))
+06:55:14.168 [system.rpt] [info] 
+ARMY::battle_general_destroy()
+06:55:14.168 [system.rpt] [info] 
+UNIT::general_remove()(d158c120 - army(d8fc0f00), unit(d98a9000))
+06:55:14.169 [system.rpt] [info] 
+battle phase is BP_NONE
+06:55:14.169 [system.rpt] [info] end_game_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] battle_replay_file_requester scroll closed
+
+06:55:14.169 [system.rpt] [info] file_io_result_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] audio_options_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] gfx_options_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] battle_options_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] camera_options_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] confirm_quit_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] overwrite_confirmation_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] file_delete_confirmation_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] sound_provider_error_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] extended_options_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] post_battle_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] help_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] post_battle_stats_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] siege_equipement_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] conditions_complete_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] network_info_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] unit_info_scroll scroll closed
+
+06:55:14.169 [system.rpt] [info] network_stall_dialog scroll closed
+
+06:55:14.169 [system.rpt] [info] UI Texture Handler Closed
+
+06:55:14.172 [system.rpt] [info] Battle water: configuration 'classic', classic water
+
+06:55:14.172 [system.rpt] [info] 
+*** Event handler close complete, available texture mem is 7297165620. ***
+
+06:55:14.172 [system.rpt] [info] 
+
+06:55:14.172 [core.gfx] [info] DeviceManager::setMode: 1280x720 type=1 vsync=false
+06:55:14.172 [core.gfx] [info] DeviceManager::setMode: borderless resolved to 1280x720
+06:55:14.202 [system.rpt] [info] sprites_close()...
+06:55:14.202 [system.rpt] [info] ..sprites_close()
+
+06:55:14.202 [system.rpt] [info] sprites_open()...
+06:55:14.202 [system.rpt] [info] Entering new video mode with 7355978KB available Video memory.
+
+06:55:14.203 [system.rpt] [info] Loading string table: data/text/english/quotes.txt
+
+06:55:14.205 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:55:14.263 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=56x29 (logical=44x29, ratio=1.27x1.00), phys_ascent=22, physLineSpacing=24 (logical=25), physAdv['W']=26 (logical=21, expected=26.2)
+06:55:14.264 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:55:14.295 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=40x22 (logical=33x24, ratio=1.21x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=19 (logical=15, expected=18.8)
+06:55:14.296 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:55:14.326 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=30x22 (logical=33x24, ratio=0.91x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=14 (logical=15, expected=14.1)
+06:55:14.326 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.357 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=36x21 (logical=29x21, ratio=1.24x1.00), phys_ascent=16, physLineSpacing=15 (logical=16), physAdv['W']=17 (logical=13, expected=16.2)
+06:55:14.357 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:55:14.371 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=34x22 (logical=27x24, ratio=1.26x0.92), phys_ascent=17, physLineSpacing=21 (logical=22), physAdv['W']=23 (logical=18, expected=22.5)
+06:55:14.372 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.384 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=27x17 (logical=21x18, ratio=1.29x0.94), phys_ascent=13, physLineSpacing=16 (logical=17), physAdv['W']=18 (logical=14, expected=17.5)
+06:55:14.385 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.396 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=19x14 (logical=16x14, ratio=1.19x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=13 (logical=10, expected=12.5)
+06:55:14.397 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.409 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=14x14 (logical=16x14, ratio=0.88x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=9 (logical=10, expected=9.4)
+06:55:14.409 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:55:14.409 [system.rpt] [info] 
+Texture Load Succeeded: pass 0 , texture memload 524288.
+
+06:55:14.409 [system.rpt] [info] Texture mem load (in kb): (unresizeable)      524, TRP_SPRITES          0, TRP_UNIT_MODELS        0.
+
+06:55:14.409 [system.rpt] [info] Texture mem load (in kb): TRP_LANDSCAPE         0, TRP_BUILDINGS        0, TRP_CLOUDS             0.
+
+06:55:14.409 [system.rpt] [info] Texture mem load (in kb): TRP_SHADOWS           0.
+
+06:55:14.409 [system.rpt] [info] 
+
+06:55:14.409 [system.rpt] [info] 
+*** Event handler open complete, available texture mem is 7546968372. ***
+
+06:55:14.409 [system.rpt] [info] 
+
+06:55:14.486 [system.rpt] [info] 
+*** Event handler close complete, available texture mem is 7523998004. ***
+
+06:55:14.486 [system.rpt] [info] 
+
+06:55:14.486 [core.gfx] [info] DeviceManager::setMode: 1280x720 type=1 vsync=false
+06:55:14.486 [core.gfx] [info] DeviceManager::setMode: borderless resolved to 1280x720
+06:55:14.491 [system.rpt] [info] sprites_close()...
+06:55:14.491 [system.rpt] [info] ..sprites_close()
+
+06:55:14.491 [system.rpt] [info] sprites_open()...
+06:55:14.491 [system.rpt] [info] Entering new video mode with 7360394KB available Video memory.
+
+06:55:14.509 [system.rpt] [info] 
+battle phase is BP_NONE
+06:55:14.509 [system.rpt] [info] 
+sundry manager closed
+06:55:14.511 [system.rpt] [info] LOCOMOTION_OBSTACLE_HANDLER_AVOID touches  = 0
+
+06:55:14.511 [system.rpt] [info] LOCOMOTION_OBSTACLE_HANDLER_AVOID advances = 293349
+
+06:55:14.511 [system.rpt] [info] LOCOMOTION_OBSTACLE_HANDLER_AVOID average  = 0
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.511 [system.rpt] [info] BATTLE_ALLIANCE_STATS::clear() setting battle result to none
+
+06:55:14.540 [system.rpt] [info] Loading string table: data/text/english/battle_descriptions.txt
+
+06:55:14.542 [system.rpt] [info] Loading string table: data/text/english/campaign_descriptions.txt
+
+06:55:14.547 [system.rpt] [info] FMV create: RenderFile('data/menu/dump0000.m1v')
+
+06:55:14.550 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> REJECT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::CheckMediaType -> ACCEPT
+
+06:55:14.618 [system.rpt] [info] VIDEO_CLIP_SPRITE::SetMediaType called
+
+06:55:14.618 [system.rpt] [info]   format: D3DFMT=88, bpp=4
+
+06:55:14.618 [system.rpt] [info]   source: 512x384, pitch=2048
+
+06:55:14.632 [system.rpt] [info] opening FMV
+
+06:55:14.651 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:55:14.651 [system.rpt] [info] MUSIC: init_events bank=000002bbd96b1080 culture=0
+
+06:55:14.651 [system.rpt] [info] MUSIC: state MUSIC_BATTLE_CUSTOM has NO event for culture 0
+
+06:55:14.651 [system.rpt] [info] MUSIC: state MUSIC_STRATMAP_WINTER has NO event for culture 0
+
+06:55:14.651 [system.rpt] [info] MUSIC: state MUSIC_CITY has NO event for culture 0
+
+06:55:14.651 [system.rpt] [info] MUSIC: Changing state to MUSIC_FRONTEND
+
+06:55:14.651 [system.rpt] [info] MUSIC: play_sound for state MUSIC_FRONTEND => track valid=1
+
+06:55:14.652 [system.rpt] [info] SOUND(music): streaming 'data/sounds/music/Frontend1-Rome_Total_War.mp3'
+
+06:55:14.687 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=56x29 (logical=44x29, ratio=1.27x1.00), phys_ascent=22, physLineSpacing=24 (logical=25), physAdv['W']=26 (logical=21, expected=26.2)
+06:55:14.688 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:55:14.716 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=40x22 (logical=33x24, ratio=1.21x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=19 (logical=15, expected=18.8)
+06:55:14.717 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:55:14.747 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=30x22 (logical=33x24, ratio=0.91x0.92), phys_ascent=16, physLineSpacing=17 (logical=18), physAdv['W']=14 (logical=15, expected=14.1)
+06:55:14.748 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.778 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=36x21 (logical=29x21, ratio=1.24x1.00), phys_ascent=16, physLineSpacing=15 (logical=16), physAdv['W']=17 (logical=13, expected=16.2)
+06:55:14.778 [system.rpt] [info] Caching 7x15 characters (105)
+
+06:55:14.791 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=34x22 (logical=27x24, ratio=1.26x0.92), phys_ascent=17, physLineSpacing=21 (logical=22), physAdv['W']=23 (logical=18, expected=22.5)
+06:55:14.792 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.805 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=27x17 (logical=21x18, ratio=1.29x0.94), phys_ascent=13, physLineSpacing=16 (logical=17), physAdv['W']=18 (logical=14, expected=17.5)
+06:55:14.805 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.817 [core.font] [info] prepare_physical: scale=1.25x0.94, phys_cell=19x14 (logical=16x14, ratio=1.19x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=13 (logical=10, expected=12.5)
+06:55:14.818 [system.rpt] [info] Caching 8x13 characters (104)
+
+06:55:14.829 [core.font] [info] prepare_physical: scale=0.94x0.94, phys_cell=14x14 (logical=16x14, ratio=0.88x1.00), phys_ascent=11, physLineSpacing=11 (logical=12), physAdv['W']=9 (logical=10, expected=9.4)
+06:55:14.830 [system.rpt] [info] Caching 10x10 characters (100)
+
+06:55:14.836 [system.rpt] [info] 
+Texture Load Succeeded: pass 0 , texture memload 24064320.
+
+06:55:14.836 [system.rpt] [info] Texture mem load (in kb): (unresizeable)    23331, TRP_SPRITES        734, TRP_UNIT_MODELS        0.
+
+06:55:14.836 [system.rpt] [info] Texture mem load (in kb): TRP_LANDSCAPE         0, TRP_BUILDINGS        0, TRP_CLOUDS             0.
+
+06:55:14.836 [system.rpt] [info] Texture mem load (in kb): TRP_SHADOWS           0.
+
+06:55:14.836 [system.rpt] [info] 
+
+06:55:14.845 [system.rpt] [info] Capture front buffer copy time 7
+
+06:55:14.846 [system.rpt] [info] 
+*** Event handler open complete, available texture mem is 7527004468. ***
+
+06:55:14.846 [system.rpt] [info] 
+
+06:55:14.861 [system.rpt] [info] sprites_bind: stage 0 lost texture 000002bbe03727c0 between queue and flush, rebound (output ok)
+
+06:55:17.282 [system.rpt] [info] closing FMV
+
+06:55:17.282 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:55:17.288 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:55:17.288 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:55:17.288 [system.rpt] [info] destroying FMV
+
+06:55:17.288 [system.rpt] [info] VIDEO_CLIP::stop() called
+
+06:55:17.288 [system.rpt] [info]   IMediaControl::Stop() returned 0x00000000
+
+06:55:17.288 [system.rpt] [info]   stop() finished, seeking to 0
+
+06:55:17.292 [system.rpt] [info] UI Texture Handler Closed
+
+06:55:17.293 [system.rpt] [info] closing FMV
+
+06:55:17.293 [system.rpt] [info] closing FMV
+
+06:55:17.293 [system.rpt] [info] closing FMV
+
+06:55:17.294 [ui.frp] [info] [FRP] 'ui.main' graph shutdown (is_closing_vm = true): 15 nodes total
+06:55:17.295 [ui.frp] [info] [FRP] 'ui.main' shutdown(closing=true) finished in 0 ms, 0 nodes remaining
+06:55:17.298 [script.runtime] [info] script runtime down
+06:55:17.303 [system.rpt] [info] Called network close
+
+06:55:17.303 [system.rpt] [info] 
+
+Event triggers information:
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleArmyRouted
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event LeaderDestroyedFaction
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CharacterDamagedByDisaster
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CeasedQuaestor
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CeasedPontifexMaximus
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event UngarrisonedFort
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event EventCounter
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event LeaderOrderedAssassination
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event UnitTrained
+
+06:55:17.303 [system.rpt] [info] 019 triggers tested by event GovernorBuildingCompleted
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event GovernorBuildingDestroyed
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event GovernorThrowRaces
+
+06:55:17.303 [system.rpt] [info] 005 triggers tested by event EnslavePopulation
+
+06:55:17.303 [system.rpt] [info] 006 triggers tested by event CharacterPanelOpen
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event DiplomacyPanelOpen
+
+06:55:17.303 [system.rpt] [info] 017 triggers tested by event FactionTurnStart
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event GeneralCaptureWonder
+
+06:55:17.303 [system.rpt] [info] 003 triggers tested by event OfferedForMarriage
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BecomeConsul
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BecomePontifexMaximus
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event QuaestorInvestigationMinor
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event LeaderOrderedSabotage
+
+06:55:17.303 [system.rpt] [info] 008 triggers tested by event GovernorCityRiots
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event SenateMissionsPanelOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event ConstructionPanelOpen
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event NavalAutoResolvePanelOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event ShortcutTriggered
+
+06:55:17.303 [system.rpt] [info] 035 triggers tested by event ScrollOpened
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BattlePlayerUnitRouts
+
+06:55:17.303 [system.rpt] [info] 003 triggers tested by event OfferedForAdoption
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event FactionDestroyed
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event Birth
+
+06:55:17.303 [system.rpt] [info] 014 triggers tested by event SettlementTurnStart
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event SettlementTurnEnd
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BuildingDestroyed
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event CityRebels
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event SettlementPanelOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event LeaderSenateMissionFailed
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleFinished
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event HordeFormed
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BecomesFactionHeir
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event QuaestorInvestigationMajor
+
+06:55:17.303 [system.rpt] [info] 009 triggers tested by event CharacterBecomesAFather
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event Insurrection
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event DiplomatSelected
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event DiplomaticStandingPanelOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event AbandonShowMe
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BattleWallsBreachedByEngine
+
+06:55:17.303 [system.rpt] [info] 013 triggers tested by event BattleAiCommenced
+
+06:55:17.303 [system.rpt] [info] 007 triggers tested by event BattleEnemyAttacksSettlementBuilding
+
+06:55:17.303 [system.rpt] [info] 003 triggers tested by event BattleEnemyUnitRouts
+
+06:55:17.303 [system.rpt] [info] 068 triggers tested by event PostBattle
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleWallsCaptured
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BecomeQuaestor
+
+06:55:17.303 [system.rpt] [info] 004 triggers tested by event AssassinationMission
+
+06:55:17.303 [system.rpt] [info] 004 triggers tested by event SabotageMission
+
+06:55:17.303 [system.rpt] [info] 003 triggers tested by event NewAdmiralCreated
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BuildingCompleted
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event GovernorPlugInCompleted
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event ExterminatePopulation
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event RequestMercenariesAdvice
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BecomeAedile
+
+06:55:17.303 [system.rpt] [info] 031 triggers tested by event BattleEnemyUnitAttacksPlayerUnit
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleUnitRouts
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event HireMercenaries
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event Disaster
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CeasedPraetor
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event CharacterTurnStart
+
+06:55:17.303 [system.rpt] [info] 285 triggers tested by event CharacterTurnEnd
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event CitySacked
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event SenateOfficesPanelOpen
+
+06:55:17.303 [system.rpt] [info] 004 triggers tested by event SettlementScrollAdviceRequested
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event PreBattle
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BattleBattleGatesDestroyedByEngine
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event GeneralAssaultsResidence
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BriberyMission
+
+06:55:17.303 [system.rpt] [info] 004 triggers tested by event GovernorCityRebels
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event FamilyTreePanelOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event AdviceSupressed
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event ScriptedAdvice
+
+06:55:17.303 [system.rpt] [info] 003 triggers tested by event LesserGeneralOfferedForAdoption
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BecomePraetor
+
+06:55:17.303 [system.rpt] [info] 132 triggers tested by event CharacterComesOfAge
+
+06:55:17.303 [system.rpt] [info] 013 triggers tested by event CharacterMarries
+
+06:55:17.303 [system.rpt] [info] 004 triggers tested by event SpyMission
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event LeaderSenateMissionSuccess
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event PlugInCompleted
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event MultiTurnMove
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event RecruitmentPanelOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event Idle
+
+06:55:17.303 [system.rpt] [info] 005 triggers tested by event DeclineAutomatedSettlementManagement
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleUnitGoesBerserk
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleReinforcementsArrive
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event FactionTurnEnd
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event SenateExposure
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event QuaestorInvestigation
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event GeneralDevastatesTile
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event FinancesPanelOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event FactionSummaryPanelOpen
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event NavalPreBattleScrollAdviceRequested
+
+06:55:17.303 [system.rpt] [info] 068 triggers tested by event BattlePlayerUnitAttacksEnemyUnit
+
+06:55:17.303 [system.rpt] [info] 003 triggers tested by event BrotherAdopted
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CeasedAedile
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CapturedLegionaryEagle
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event PopularSupportForOverthrow
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event NewTurnStart
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event RefuseBribe
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event UngarrisonedSettlement
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event HireMercenariesPanelOpen
+
+06:55:17.303 [system.rpt] [info] 212 triggers tested by event RequestTrainingAdvice
+
+06:55:17.303 [system.rpt] [info] 003 triggers tested by event PreBattleWithdrawal
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleEnemyUnitGoesBerserk
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event FactionWarDeclared
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event SenateOutlawsFaction
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event LeaderOrderedBribery
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event AcceptBribe
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event CityRiots
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event IncomingMessage
+
+06:55:17.303 [system.rpt] [info] 022 triggers tested by event ButtonPressed
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event BattleGeneralRouted
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event GeneralCaptureResidence
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event RecapturedLegionaryEagle
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event SenateReadyToOutlawFaction
+
+06:55:17.303 [system.rpt] [info] 007 triggers tested by event SufferAssassinationAttempt
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event LeaderOrderedDiplomacy
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event TradePanelOpen
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event BecomesFactionLeader
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleSiegeEngineDestroyed
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleGatesAttackedByEngine
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleGatesAttackedByPlayerEngine
+
+06:55:17.303 [system.rpt] [info] 080 triggers tested by event BattleConflictPhaseCommenced
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattlePlayerUnitGoesBerserk
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BattlePlayerSiegeEngineDestroyed
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BattleEnemySiegeEngineDestroyed
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleGeneralKilled
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CeasedCensor
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event CharacterTurnEndInSettlement
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event ExecutesASpyOnAMission
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event LeaderOrderedSpyingMission
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event ExecutesAnAssassinOnAMission
+
+06:55:17.303 [system.rpt] [info] 005 triggers tested by event SettlementSelected
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleSiegeEngineDocksWall
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event BattleDelayPhaseCommenced
+
+06:55:17.303 [system.rpt] [info] 047 triggers tested by event BattleDeploymentPhaseCommenced
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event CeasedFactionLeader
+
+06:55:17.303 [system.rpt] [info] 011 triggers tested by event AgentCreated
+
+06:55:17.303 [system.rpt] [info] 009 triggers tested by event CharacterSelected
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event PreBattlePanelOpen
+
+06:55:17.303 [system.rpt] [info] 016 triggers tested by event MessageOpen
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event GameReloaded
+
+06:55:17.303 [system.rpt] [info] 032 triggers tested by event BattlePlayerAttacksSettlementBuilding
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event GeneralCaptureSettlement
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event BecomeCensor
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event CeasedFactionHeir
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event CeasedConsul
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event LostLegionaryEagle
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event AcquiredAncillary
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event GovernorAgentCreated
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event EscPressed
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event BattleGatesAttackedByEnemyEngine
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event DiplomacyMission
+
+06:55:17.303 [system.rpt] [info] 004 triggers tested by event GovernorUnitTrained
+
+06:55:17.303 [system.rpt] [info] 002 triggers tested by event GovernorThrowGames
+
+06:55:17.303 [system.rpt] [info] 308 triggers tested by event RequestBuildingAdvice
+
+06:55:17.303 [system.rpt] [info] 000 triggers tested by event ScrollClosed
+
+06:55:17.303 [system.rpt] [info] 043 triggers tested by event ScrollAdviceRequested
+
+06:55:17.303 [system.rpt] [info] 001 triggers tested by event PreBattleScrollAdviceRequested
+
+06:55:17.303 [system.rpt] [info] 
+End of event triggers information
+
+
+06:55:17.306 [ui.gui] [info] strboxcache: resetCnt=0 priCache.bb=8 secCache.bb=0 h2i_str=5 h2i_char=3  (strVisBoxCnt=0)
+06:55:17.306 [ui.gui] [info] gui: max 0 inscriptions
+06:55:17.306 [core.assert] [fatal] ASSERT FAILED: src\core\ui\gui\GuiDriver.cpp(938): !registry[i].tex
+GuiHost::shutdownDriver: texture 'data/ui/roman/interface/sharedpage_01.tga' still registered
+  at   src/core/logging/log.cpp (260): Log::emitExplicit+1F4
+  at   src/core/logging/log.cpp (290): Log::Detail::Stream::~Stream+46
+  at   src/core/system/assert.cpp (477): Core::RetailAssertLog+104
+  at   src/core/ui/gui/guidriver.cpp (938): GuiHost::shutdownDriver+2A8
+  at   src/core/ui/host/uihost.cpp (315): UiHost::shutdown+8E
+  at   src/game_rtw/romans.cpp (1577): close_game+69
+  at   src/game_rtw/romans.cpp (1500): WinMainInner+1F1E
+  at   src/game/romans_seh.cpp (61): WinMainExceptionHandled+11
+  at   src/game_rtw/romans.cpp (588): WinMain+DC6
+  at   d:/a/_work/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl (288): static int __scrt_common_main_seh()+109
+  at 0x00007FFEF98E7374 (File and line number not available): BaseThreadInitThunk
+  at 0x00007FFEFB2FCC91 (File and line number not available): RtlUserThreadStart
+06:55:17.314 [ui.gui] [info] UiHost: shut down
+06:55:17.314 [system.rpt] [info] libs called display_close().
+
+06:55:17.349 [system.rpt] [info] THREAD HWM: 0
+
