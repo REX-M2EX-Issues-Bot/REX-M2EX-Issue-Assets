@@ -346,5 +346,14 @@
     "source": "message",
     "requested_by": "arthurmorgan.42",
     "previous": []
+  },
+  "1585332931927216178": {
+    "repo": "Pannoniae/m2tw",
+    "number": 574,
+    "url": "https://github.com/Pannoniae/m2tw/issues/574",
+    "kind": "bug",
+    "source": "message",
+    "requested_by": "pannoniae",
+    "previous": []
   }
 }
