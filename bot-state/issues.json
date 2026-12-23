@@ -400,5 +400,14 @@
     "source": "message",
     "requested_by": "pannoniae",
     "previous": []
+  },
+  "1585407282030584050": {
+    "repo": "Pannoniae/m2tw",
+    "number": 586,
+    "url": "https://github.com/Pannoniae/m2tw/issues/586",
+    "kind": "feature",
+    "source": "post",
+    "requested_by": "arthurmorgan.42",
+    "previous": []
   }
 }
