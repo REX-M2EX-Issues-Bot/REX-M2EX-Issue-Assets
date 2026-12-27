@@ -445,5 +445,14 @@
     "source": "post",
     "requested_by": "nokinsu",
     "previous": []
+  },
+  "1586724951124213790": {
+    "repo": "Pannoniae/m2tw",
+    "number": 624,
+    "url": "https://github.com/Pannoniae/m2tw/issues/624",
+    "kind": "feature",
+    "source": "post",
+    "requested_by": "walhalla8814",
+    "previous": []
   }
 }
