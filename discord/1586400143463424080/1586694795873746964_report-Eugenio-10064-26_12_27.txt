@@ -1,0 +1,69 @@
+Sun Dec 27 11:04:02 2026
+Build: development x64 77080007b (Dec 25 2026 03:49:42)
+Mod: mods/BellumCrucis7
+Symbols: XDB loaded (git: 77080007b2778ff332f)
+Signature: VALID (official M2EX)
+Logging: enabled
+Processor: Architecture = 9, level = 6, rev = 5E03, mask = FF
+OS: maj = 10, min = 0, build = 22621, ''
+
+Address: 0000000140FDB571  0001:00FDA571  F:\SteamLibrary\steamapps\common\Medieval II Total War\M2EX.exe
+Exception C0000005  EXCEPTION_ACCESS_VIOLATION
+GetLastError() = 00000000(0), errno = 9
+
+Registers
+RAX=0000000000000000  RBX=0000000000000001  RCX=0000000030A95160  RDX=000002C23083D7A0
+RSI=000002C23F919648  RDI=0000000000000000  R8=000002C2307C7C00   R9=0000000000000001
+R10=0000000030A95160  R11=0000001811B48548  R12=0000000000000000  R13=00000016CF5E2500
+R14=0000001811B48550  R15=0000000000000000
+RIP=0000000140FDB571
+RSP=000000000014DA50  RBP=000000000014E300
+DS=002B  ES=002B  FS=0053  GS=002B
+Flags=00010206
+
+Faulting address: 0000001811B48550 (read)
+Bytes at RIP: 4D 8B 36 4D 2B 33 49 BB CD CC CC CC CC CC CC CC
+
+
+Stack
+0x0000000140FDB571  0x000000000014E1F0  UNIT_RENDERER::render_indiv+C61  src/game/display/units/unit_render.cpp(2027)
+0x00000001410946A3  0x000000000014E3F0  UNIT_RENDERER::unit_render_aux<OFFICER_ACCESS_HELPER>+6E3  src/game/display/units/unit_render.cpp(1223)
+0x0000000140FD763E  0x000000000014E4C0  UNIT_RENDERER::unit_render+60E  src/game/display/units/unit_render.cpp(991)
+0x0000000142268819  0x000000000014E600  Gfx::Viewport::Render+BA9  src/core/graphics/viewport.cpp(206)
+0x00000001421FB1A4  0x000000000014E680  Gfx::Graphics::Render+314  src/core/graphics/graphics.cpp(944)
+0x0000000141AC4FF5  0x000000000014E970  UI::UI_RADAR_MAP::generate+C85  src/game/UI/ui_radar.cpp(1514)
+0x0000000140EF42B5  0x000000000014E9A0  DISPLAY::GAME_GFX::BattleRenderFirstTime+D5  src/game/display/game_gfx.cpp(2167)
+0x00000001411935FF  0x000000000014EA90  BATTLE_GAME_HANDLER::display_draw+9F  src/game/game_battle_handler.cpp(1105)
+0x00000001413D5EE9  0x000000000014F040  handler_run_loop+DB9  src/game/romans_event_handler.cpp(773)
+0x00000001400D04DB  0x000000000014F650  WinMainInner+250B  src/game/romans.cpp(1609)
+0x00000001400D2231  0x000000000014FAA0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x00000001400CDA1C  0x000000000014FEE0  WinMain+AAC  src/game/romans.cpp(701)
+0x00000001424E2459  0x000000000014FF20  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FFB2F57257D  0x000000000014FF50  BaseThreadInitThunk+1D
+0x00007FFB3042AF08  0x000000000014FFD0  RtlUserThreadStart+28
+
+Stack
+0x0000000140FDB571  0x000000000014E1F0  UNIT_RENDERER::render_indiv+C61  src/game/display/units/unit_render.cpp(2027)
+0x00000001410946A3  0x000000000014E3F0  UNIT_RENDERER::unit_render_aux<OFFICER_ACCESS_HELPER>+6E3  src/game/display/units/unit_render.cpp(1223)
+0x0000000140FD763E  0x000000000014E4C0  UNIT_RENDERER::unit_render+60E  src/game/display/units/unit_render.cpp(991)
+0x0000000142268819  0x000000000014E600  Gfx::Viewport::Render+BA9  src/core/graphics/viewport.cpp(206)
+0x00000001421FB1A4  0x000000000014E680  Gfx::Graphics::Render+314  src/core/graphics/graphics.cpp(944)
+0x0000000141AC4FF5  0x000000000014E970  UI::UI_RADAR_MAP::generate+C85  src/game/UI/ui_radar.cpp(1514)
+0x0000000140EF42B5  0x000000000014E9A0  DISPLAY::GAME_GFX::BattleRenderFirstTime+D5  src/game/display/game_gfx.cpp(2167)
+0x00000001411935FF  0x000000000014EA90  BATTLE_GAME_HANDLER::display_draw+9F  src/game/game_battle_handler.cpp(1105)
+0x00000001413D5EE9  0x000000000014F040  handler_run_loop+DB9  src/game/romans_event_handler.cpp(773)
+0x00000001400D04DB  0x000000000014F650  WinMainInner+250B  src/game/romans.cpp(1609)
+0x00000001400D2231  0x000000000014FAA0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x00000001400CDA1C  0x000000000014FEE0  WinMain+AAC  src/game/romans.cpp(701)
+0x00000001424E2459  0x000000000014FF20  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FFB2F57257D  0x000000000014FF50  BaseThreadInitThunk+1D
+0x00007FFB3042AF08  0x000000000014FFD0  RtlUserThreadStart+28
+
+Scripting
+  VMs: Lua=up Squirrel=up
+  Phase: CampaignStart
+  Handler: <none executing>
+  Native modules: 0
+  Script log: last 0 of 0 (0 dropped)
+
+
