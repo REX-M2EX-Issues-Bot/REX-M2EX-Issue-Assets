@@ -1,0 +1,71 @@
+Thu Dec 10 20:43:05 2026
+Build: development x64 e00a81ef5 (Dec  7 2026 00:03:23)
+Mod: mods/youerfuming
+Symbols: XDB loaded (git: 4fb3cf7257646e002cb)
+*** XDB/BUILD MISMATCH - wank stack; update the exe and its .xdb together ***
+Signature: VALID (official M2EX)
+Logging: enabled
+Processor: Architecture = 9, level = 6, rev = B701, mask = FFFFFF
+OS: maj = 10, min = 0, build = 26300, ''
+
+Address: 0000000140C0D788  0001:00C0C788  D:\SteamLibrary\steamapps\common\Medieval II Total War\M2EX.exe
+Exception C0000005  EXCEPTION_ACCESS_VIOLATION
+GetLastError() = 00000000(0), errno = 0
+
+Registers
+RAX=0000000000000000  RBX=6F7263735F6E6769  RCX=000003EE07225FF8  RDX=000000000015D970
+RSI=000000000015DDF0  RDI=000000000015D970  R8=000000000015DDF0   R9=0000000000000000
+R10=000000000000005C  R11=000000000015D540  R12=000003EE1C2CFAE0  R13=0000000000000002
+R14=000003EE24C83380  R15=0000000000000000
+RIP=0000000140C0D788
+RSP=000000000015D510  RBP=000000000015D650
+DS=002B  ES=002B  FS=0053  GS=002B
+Flags=00010246
+
+Faulting address: FFFFFFFFFFFFFFFF (read)
+Bytes at RIP: 48 8B 4B 28 48 85 C9 74 13 48 8B 01 FF 50 08 84
+
+
+Stack
+0x0000000140C0D788  0x000000000015D540  BUILDING_DESCRIPTION_BUILDING_LEVEL::basic_caps_get+38  src/game/building_description.cpp(215)
+0x0000000141494AAA  0x000000000015DD80  SETTLEMENT::get_capabilities_without_damage+15A  src/game/settlement_construction.cpp(3094)
+0x00000001412E6526  0x000000000015E650  RECRUITMENT_POOL::building_completed+66  src/game/recruitment_pool.cpp(162)
+0x0000000140C023A9  0x000000000015E890  BUILDING_DB::create+119  src/game/building_db.cpp(3901)
+0x0000000140FF13F4  0x000000000015E990  DEVCON_CMD_CREATEBUILDING::execute+714  src/game/env/dev_console.cpp(5167)
+0x0000000140FD6C61  0x000000000015E9D0  DEVCON_MANAGER::execute+661  src/game/env/dev_console.cpp(290)
+0x000000014178525D  0x000000000015EA90  UI::UI_CONSOLE::handleNewline+14D  src/game/UI/romans_ui.cpp(398)
+0x000000014159319C  0x000000000015EB00  static class ROME_INPUT_SAVE::ProcessEvents::__l3::<lambda_1> std::for_each<std::_Deque_iterator<std::_Deque_val<std::_Deque_simple_types<boost::variant<Core::KeyEvent,Core::CharEvent,Core::MouseEvent,InputSaverDetail::FocusEvent> > > >,`ROME_INPUT_SAVE::ProcessEvents'::`3'::<lambda_1> >(class std::_Deque_iterator<std::_Deque_val<std::_Deque_simple_types<boost::variant<Core::KeyEvent,Core::CharEvent,Core::MouseEvent,InputSaverDetail::FocusEvent> > > >, class std::_Deque_iterator<std::_Deque_val<std::_Deque+CC  D:/dev/ide/vsi/VC/Tools/MSVC/14.53.36930/include/algorithm(766)
+0x000000014131D158  0x000000000015F080  handler_run_loop+C98  src/game/romans_event_handler.cpp(708)
+0x00000001400C6019  0x000000000015F6A0  WinMainInner+2509  src/game/romans.cpp(1603)
+0x00000001400C7E21  0x000000000015FAF0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x00000001400C354A  0x000000000015FF10  WinMain+AEA  src/game/romans.cpp(698)
+0x0000000142338B49  0x000000000015FF50  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FFFBBB4DDA7  0x000000000015FF80  BaseThreadInitThunk+17
+0x00007FFFBD0B9C6C  0x000000000015FFD0  RtlUserThreadStart+2C
+
+Stack
+0x0000000140C0D788  0x000000000015D540  BUILDING_DESCRIPTION_BUILDING_LEVEL::basic_caps_get+38  src/game/building_description.cpp(215)
+0x0000000141494AAA  0x000000000015DD80  SETTLEMENT::get_capabilities_without_damage+15A  src/game/settlement_construction.cpp(3094)
+0x00000001412E6526  0x000000000015E650  RECRUITMENT_POOL::building_completed+66  src/game/recruitment_pool.cpp(162)
+0x0000000140C023A9  0x000000000015E890  BUILDING_DB::create+119  src/game/building_db.cpp(3901)
+0x0000000140FF13F4  0x000000000015E990  DEVCON_CMD_CREATEBUILDING::execute+714  src/game/env/dev_console.cpp(5167)
+0x0000000140FD6C61  0x000000000015E9D0  DEVCON_MANAGER::execute+661  src/game/env/dev_console.cpp(290)
+0x000000014178525D  0x000000000015EA90  UI::UI_CONSOLE::handleNewline+14D  src/game/UI/romans_ui.cpp(398)
+0x000000014159319C  0x000000000015EB00  static class ROME_INPUT_SAVE::ProcessEvents::__l3::<lambda_1> std::for_each<std::_Deque_iterator<std::_Deque_val<std::_Deque_simple_types<boost::variant<Core::KeyEvent,Core::CharEvent,Core::MouseEvent,InputSaverDetail::FocusEvent> > > >,`ROME_INPUT_SAVE::ProcessEvents'::`3'::<lambda_1> >(class std::_Deque_iterator<std::_Deque_val<std::_Deque_simple_types<boost::variant<Core::KeyEvent,Core::CharEvent,Core::MouseEvent,InputSaverDetail::FocusEvent> > > >, class std::_Deque_iterator<std::_Deque_val<std::_Deque+CC  D:/dev/ide/vsi/VC/Tools/MSVC/14.53.36930/include/algorithm(766)
+0x000000014131D158  0x000000000015F080  handler_run_loop+C98  src/game/romans_event_handler.cpp(708)
+0x00000001400C6019  0x000000000015F6A0  WinMainInner+2509  src/game/romans.cpp(1603)
+0x00000001400C7E21  0x000000000015FAF0  WinMainExceptionHandled+11  src/game/romans_seh.cpp(61)
+0x00000001400C354A  0x000000000015FF10  WinMain+AEA  src/game/romans.cpp(698)
+0x0000000142338B49  0x000000000015FF50  static int __scrt_common_main_seh()+109  F:/1/s/src/vctools/crt/vcstartup/src/startup/exe_common.inl(288)
+0x00007FFFBBB4DDA7  0x000000000015FF80  BaseThreadInitThunk+17
+0x00007FFFBD0B9C6C  0x000000000015FFD0  RtlUserThreadStart+2C
+
+Scripting
+  VMs: Lua=up Squirrel=up
+  Phase: CampaignStart
+  Handler: <none executing>
+  Native modules: 0
+  Script log: last 2 of 2 (0 dropped)
+    [御览台] 宗教数量不可读
+    [御览台] 已加载：F3 御览台，F4 军队；护甲 / 兵器 / 经验默认 3 / 3 / 9
+
