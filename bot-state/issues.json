@@ -490,5 +490,14 @@
     "source": "post",
     "requested_by": "walhalla8814",
     "previous": []
+  },
+  "1588690012277313667": {
+    "repo": "Pannoniae/m2tw",
+    "number": 690,
+    "url": "https://github.com/Pannoniae/m2tw/issues/690",
+    "kind": "bug",
+    "source": "post",
+    "requested_by": "walhalla8814",
+    "previous": []
   }
 }
